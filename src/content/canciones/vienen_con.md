@@ -27,8 +27,7 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/viene
 numeroPapel: ""
 ---
 [C]Vienen con alegría, Señor
-  SOL                   DO-DO7
- cantando vienen con alegría, Señor,
+ c[G]antando vienen con ale[C]grí[C7]a, Señor,
  [F]los que caminan p[C]or la vida, [A7]Señor,
  s[Dm]embrando tu [G]paz y amo[C]r.
  [C]Vienen trayendo la espera[G]nza,

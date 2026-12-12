@@ -1,13 +1,14 @@
 ---
+import { ruta } from '../utils/ruta';
 
 ---
 <div id="main-menu" class="nav-links">
     
-    <a href="/">Inicio </a>
-    <a href="/canciones/"> · Canciones</a>
-    <a href="/autores/"> · Autores</a>
-    <a href="/temas/"> · Temas</a>
-    <a href="/secciones/"> · Secciones</a>
-    <a href="/buscar/"> · Buscar</a>
-    <a href="/tags/"> · Etiquetas</a>
+    <a href={ruta("/")}>Inicio </a>
+    <a href={ruta("/canciones/")}> · Canciones</a>
+    <a href={ruta("/secciones/")}> · Secciones</a>
+    <a href={ruta("/buscar/")}> · Buscar</a>
+    <a href={ruta("/autores/")}> · Autores</a>
+    <a href={ruta("/temas/")}> · Temas</a>
+    <!-- <a href={ruta("/tags/")}> · Etiquetas</a> -->
 </div>

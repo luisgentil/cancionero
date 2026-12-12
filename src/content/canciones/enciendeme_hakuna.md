@@ -21,8 +21,7 @@ ponerlo [G]todo en tu presencia,
 Enciénde[D]me y déjame arder donde haga[G] falta.
 Enciénde[D]me y déjame ser t[G]u luz,    
 y así po[D]der llevarte hasta todas l[G]as almas,
-        RE          LA 7             RE
-saciar la sed que tienes Tú desde la cruz.
+saciar l[D]a sed que ti[A7]enes Tú desde la[D] cruz.
 
 [D]Hoy quisiera, Madre, 
 pone[G]r todo en tu presencia,

@@ -1,6 +1,6 @@
 ---
 title: 'Nueva versión del cancionero'
-pubDate: 2026-12-08
+pubDate: 2026-12-12
 description: 'Incorporamos novedades: secciones, búsqueda, filtros....'
 author: 'Luis G.'
 image:
@@ -19,5 +19,9 @@ Otras novedades útiles son:
 - Nueva página de búsqueda 
 - Nueva sección de Temas
 - Nueva sección de Autores.
+
+Al cambiar de versión, las direcciones de las canciones han cambiado. Para que no se rompa nada, los enlaces antiguos redirigen automáticamente a la canción correspondiente, así que tus favoritos y los enlaces compartidos seguirán funcionando.
+
+Si alguna canción no aparece o encuentras un error en una letra o un acorde, cuéntamelo y lo corregiré. ¡Gracias por la paciencia!
 
 Espero que te resulte fácil adaptarte al cambio. Y si tienes alguna sugerencia o mejora ¡estoy deseando escucharla!

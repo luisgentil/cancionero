@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../utils/ruta';
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 
@@ -17,22 +18,34 @@ const ultimaCancion = canciones
 ---
 <Base titulo="Inicio">
   <h1>Cancionero</h1>
-  <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  <p>
+    Cancionero con letras y acordes de guitarra para la liturgia, el coro y los grupos de oración.
+    Puedes <strong>transponer</strong> cada canción al tono que te venga mejor y ver
+    <strong>sólo la letra</strong> cuando no necesites los acordes.
+  </p>
+
+  <h2>Cómo encontrar un canto</h2>
+  <ul>
+    <li><a href={ruta("/canciones/")}>Todas las canciones</a>, por orden alfabético.</li>
+    <li><a href={ruta("/secciones/")}>Secciones</a> de la Misa: entrada, perdón, comunión, salida…</li>
+    <li><a href={ruta("/autores/")}>Autores</a> y <a href={ruta("/temas/")}>temas</a>.</li>
+    <li><a href={ruta("/buscar/")}>Buscador</a> por título o autor.</li>
+  </ul>
 
   {ultimaCancion && (
     <p>Última canción añadida:
-      <a href={`/canciones/${ultimaCancion.id}/`}>{ultimaCancion.data.titulo}</a>
+      <a href={ruta(`/canciones/${ultimaCancion.id}/`)}>{ultimaCancion.data.titulo}</a>
     </p>
   )}
 
   {ultimoPost && (
     <article class="ultimo-post">
       {post.image?.url && (
-        <img src={post.image.url} alt={post.image.alt ?? ''} loading="lazy" />
+        <img src={ruta(post.image.url)} alt={post.image.alt ?? ''} loading="lazy" />
       )}
       <div class="contenido">
         <p class="etiqueta">Último post</p>
-        <h2><a href={`/posts/${ultimoPost.id}/`}>{post.title}</a></h2>
+        <h2><a href={ruta(`/posts/${ultimoPost.id}/`)}>{post.title}</a></h2>
         {post.description && <p>{post.description}</p>}
       </div>
     </article>

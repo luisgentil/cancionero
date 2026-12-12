@@ -50,8 +50,7 @@ C[C]uánto he esperad[E]o este momento[Am],
   MIRA LA CR[C]UZ,
   FUE POR TI[E] FUE PORQUE TE A[Am]MO.
   NADIE TE A[F]MA [Dm]....[G]...  [C]COM[E]O Y[Am]O....
-  FA-rem-SOL     DO
-  COMO YO... COMO YO.
+  [F]COM[Dm]O YO[G]... COMO[C] YO.
 
   Yo sé bien lo que me dices,
   aunque a veces no me hables,

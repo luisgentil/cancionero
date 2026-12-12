@@ -19,12 +19,10 @@ numeroPapel: ""
  [C]Quiero que me edu[G]ques
  que me [Am]enseñes a[Em] rezar
  [F]hazme transpare[C]nte
-  SOL   DO-SOL
- lléname de paz
+ l[G]léname[C] de[G] paz
 
  [C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e
- DO SOL Lam Mim FA DO Rem-SOL-DO
- Madre, Madre, Madre, Madre
+ [C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e [C]
 
  [C]Gracias Madre [G]mía
  Por lle[Am]varnos a[Em] Jesús
@@ -33,5 +31,4 @@ numeroPapel: ""
  [C]Gracias Madr[G]e mía
  Por[Am] abrir tu c[Em]orazón,
  [F]Porque nos congr[C]egas
-   SOL      DO – SOL
- Y nos das tu amor.
+ Y [G]nos das t[C]u amo[G]r.

@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../../utils/ruta';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 
@@ -9,7 +10,7 @@ const tags = [...new Set(allPosts.flatMap(post => post.data.tags))].sort();
 <Base titulo={titulo}>
   <div class="tags">
     {tags.map((tag) => (
-      <p class="tag"><a href={`/tags/${tag}`}>{tag}</a></p>
+      <p class="tag"><a href={ruta(`/tags/${tag}`)}>{tag}</a></p>
     ))}
   </div>
 </Base>

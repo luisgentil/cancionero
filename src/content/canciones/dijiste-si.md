@@ -23,7 +23,7 @@ la v[F#m]oluntad de mi [Bm]Señor.
 
 [D]María, las tinieblas se harán [Bm]mediodía 
 a una sola palabra que [G]digas,
-en tus labios alumbra ya el [A]SOL.
+en tus labios alumbra ya el [A]sol.
 [D]María, la doncella que Dios [Bm]prometía, 
 un volcán de ternura [G]divina,
 [Em]primavera de Dios [A]REdentor.

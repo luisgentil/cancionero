@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../../utils/ruta';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slugify';
@@ -22,7 +23,7 @@ const { nombreSeccion, canciones } = Astro.props;
   <h1> {nombreSeccion}</h1>
   <ul>
     {canciones.map(c => (
-      <li><a href={`/canciones/${c.id}/`}>{c.data.titulo}</a> — {c.data.autor}</li>
+      <li><a href={ruta(`/canciones/${c.id}/`)}>{c.data.titulo}</a> — {c.data.autor}</li>
     ))}
   </ul>
 </Base>

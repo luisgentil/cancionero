@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../utils/ruta';
 import Base from '../layouts/Base.astro';
 import BlogPost from '../components/BlogPost.astro';
 import { getCollection } from 'astro:content';
@@ -6,14 +7,14 @@ import { getCollection } from 'astro:content';
 const allPosts = (await getCollection('posts')).sort(
   (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
 );
-const pageTitle = "Mi blog de aprendizaje de Astro";
+const pageTitle = "Todas las entradas del blog del cancionero";
 ---
 <Base titulo={pageTitle}>
 
-    <h1>Mi blog de Astro aprendizaje</h1>
-    <p>Aquí es donde publicaré acerca de mi viaje aprendiendo Astro.</p>
+    <h1>El blog del cancionero</h1>
+    <p>Aquí es donde encontrarás mis reflexiones y experiencias, noticias y sugerencias sobre el contenido del cancionero.</p>
     <ul>
-      {allPosts.map(post => <BlogPost url={`/posts/${post.id}/`} title={post.data.title} />)}
+      {allPosts.map(post => <BlogPost url={ruta(`/posts/${post.id}/`)} title={post.data.title} />)}
     </ul>
 
 </Base>

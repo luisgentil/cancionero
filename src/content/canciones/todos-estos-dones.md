@@ -35,10 +35,8 @@ los [G]besos de una [D]madre,
 la [A]brisa del [C#]otoño,
 el g[B]ozo de[G] soñ[E]ar.
 
- LA   LA aum SOL
-TODOS ESTOS DONES
-LA      LA aum   SOL fa#
-NOS LOS ENVIA EL SEÑOR
+T[A]ODOS [A]EST[G]OS DONES
+[A]NOS LOS [A]ENVIA[G] EL [F#]SEÑOR
 DESDE EL[C#] CIE[F#]LO
 D[D]ESDE EL [C#]CIELO
 LLEN[A]OS DE [G]AMOR[E]. [A]

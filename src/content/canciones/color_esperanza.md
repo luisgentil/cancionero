@@ -22,8 +22,7 @@ numeroPapel: ""
  cambiar el [C]aire de[D7]pende de [C]ti, 
  te ayu[E]dará val[A7]e la pen[C]a una vez[D] más. 
  SABER QUE SE P[G]UEDE, 
-    RE(/#FA)    mi
- QUERER QUE SE PUEDA,
+ QUE[D/F#]RER QUE SE P[E]UEDA,
  QUITARSE LOS M[C]IEDOS 
  SA[A7]CARLOS AF[D]UERA 
  PINTARSE LA [G]CARA 
@@ -41,9 +40,7 @@ numeroPapel: ""
 
  Senti[E]rás que el [C]alma vu[G]ela 
  por cantar [A7]una vez [D]más. 
-     mi      mi(/re#) mi(/re)
- Vale más poder brillar
-      mi(/do#)  DO           RE
- que sólo buscar ver el sol.
+ Vale[E] más pod[E/D#]er brilla[E/D]r
+ que s[E/C#]ólo buscar[C] ver el sol. [D]
 
  ESTRIBILLO

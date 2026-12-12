@@ -22,20 +22,17 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/te_seguire.html"
 numeroPapel: ""
 ---
-intro: DO DO sus4
+{comment: Intro: C Csus4}
  [C]Eres la [Em]vida para[Am] mí,
  con solo [F]verte me v[Em]iene pa[Dm]z. [G]
- SOL   DO         MI    lam   DOL +7
- Solo saber que estás aquí
+ [G]Solo s[C]aber que es[E]tás aq[Am]uí [C][C7]
  [F]disipa toda[G] oscuri[C]dad.
 
  [F]TE [G]SEGU[C]IRÉ,
  [F]IRÉ DETR[G]ÁS DE T[C]I.
  [C7]SI NO TE T[F]ENGO PARA [Em]QUÉ QUIERO V[Dm]IVIR. [G]
- SOL       DO         SOL             DO +7
- ME SOBRAN TODOS LOS TESOROS DE ESTE MUNDO
- FA                SOL                  DO    DO sus4
- SI ME FALTAS TÚ, JESÚS. YO TE QUIERO A TI.
+ [G]ME SOBRAN [C]TODOS LOS T[G]ESOROS DE ESTE M[C]UND[C7]O
+ [F]SI ME FALTAS TÚ, J[G]ESÚS. YO TE QUIERO A [C]TI. [Csus4]
 
  [C]Eres el [Em]gozo de mi [Am]ser,
  salud [F]para mi en[Em]fermeda[Dm]d, [G]

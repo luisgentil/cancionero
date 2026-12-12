@@ -25,8 +25,7 @@ numeroPapel: ""
  Dios Padre todopod[D]ero[A]-so. 
  [Bm]Señor, Hijo único, Jesucr[E]is-[A]to.
  [C#m]Señor Dios, Cordero de Dios,
-  LA-SI6   SI MI
- Hi-jo del Pa-dre.
+ H[A]i-j[B6]o del [B]Pa-[E]dre.
  3. [A]Tú que quitas el pecado del mundo,
  ten piedad de nos[D]o-t[A]ros;
  [Bm]tú que quitas el pecado del mundo,

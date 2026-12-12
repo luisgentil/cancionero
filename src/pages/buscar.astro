@@ -47,7 +47,7 @@ const indice = canciones.map(c => ({
           );
 
       lista.innerHTML = resultados
-        .map(c => `<li><a href="/canciones/${c.id}/">${c.titulo}</a> — ${c.autor}</li>`)
+        .map(c => `<li><a href="${import.meta.env.BASE_URL.replace(/\/$/, '')}/canciones/${c.id}/">${c.titulo}</a> — ${c.autor}</li>`)
         .join('');
 
       contador.textContent = q === ''

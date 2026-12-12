@@ -29,8 +29,7 @@ de los muchos que la [A]pierd[E]en?
 [E]EL QUE S[A]UFRE, [B7]MATA Y [E]MUERE
 [E]DESES[A]PERA Y[B7] ENLOQ[E]UECE
 [E]Y OTRO[A]S SON E[B7]SPECTADO[E]RES
-MI    LA-SI7-MI
-NO LO SIENTEN.
+[E]NO LO [A]SIE[B7]NTEN[E].
 
 ¿Quién bajará de la cruz
 a tanto Cristo sufriente

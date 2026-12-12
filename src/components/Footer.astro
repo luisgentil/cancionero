@@ -1,18 +1,37 @@
 ---
-import Social from './Social.astro';
+import { ruta } from '../utils/ruta';
 ---
 <style>
   footer {
     display: flex;
+    align-items: center;
     gap: 1rem;
     margin-top: 2rem;
+  }
+
+  .rss-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .rss-icon {
+    width: 1.1em;
+    height: 1.1em;
   }
 </style>
 
 
 <footer>
-    
-  <a class="tag" href="/about/"> Sobre esta web </a>
-    <a class="tag" href="/blog/">  Blog </a>
+  <a class="tag" href={ruta("/about/")}>Sobre esta web</a>
+  <a class="tag" href={ruta("/blog/")}>Blog</a>
+  <a class="tag rss-link" href="/cancionero/rss.xml" aria-label="RSS feed">
+    <svg class="rss-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle cx="5" cy="19" r="2.5" fill="currentColor" />
+      <path d="M4 4a16 16 0 0 1 16 16h-3A13 13 0 0 0 4 7V4Z" fill="currentColor" />
+      <path d="M4 10a10 10 0 0 1 10 10h-3a7 7 0 0 0-7-7v-3Z" fill="currentColor" />
+    </svg>
+    <span>RSS</span>
+  </a>
 </footer>
 

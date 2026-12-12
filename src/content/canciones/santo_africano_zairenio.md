@@ -26,8 +26,7 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: ""
 ---
-MI     LA      SI7- MI
-Santo, santo, Hosanna.  (Bis)
+[E]Santo, [A]santo, H[B7]osann[E]a.  (Bis)
 
 [E]HOSANNA EH,[A] HOSANNA[E] EH
 HOS[A]ANNA, CR[B7]ISTO J[E]ESUS.    (Bis) 
@@ -43,5 +42,4 @@ en el[B7] nombre tuyo [E]Señor.    (Bis)
 
 [E]HOSANNA EH, [A]HOSANNA[E] EH
 HOSA[A]NNA, CR[B7]ISTO JE[E]SUS.  (Bis)
-MI    LA      SI7- MI
-Santo, santo, Hosanna.  (Bis)
+[E]Santo,[A] santo, [B7]Hosan[E]na.  (Bis)

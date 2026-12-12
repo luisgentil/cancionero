@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../../utils/ruta';
 import BaseLayout from '../../layouts/Base.astro';
 import BlogPost from '../../components/BlogPost.astro';
 import { getCollection } from 'astro:content';
@@ -19,6 +20,6 @@ const { posts } = Astro.props;
 <BaseLayout titulo={tag}>
   <p>Posts etiquetados con {tag}</p>
   <ul>
-    {posts.map(post => <BlogPost url={`/posts/${post.id}/`} title={post.data.title} />)}
+    {posts.map(post => <BlogPost url={ruta(`/posts/${post.id}/`)} title={post.data.title} />)}
   </ul>
 </BaseLayout>

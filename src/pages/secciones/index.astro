@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../../utils/ruta';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slugify';
@@ -38,10 +39,10 @@ const sinSeccion = canciones.filter(c => !c.data.seccion?.length).sort(porTitulo
 
   {grupos.map(g => (
     <section id={g.id}>
-      <h2><a href={`/secciones/${g.id}/`}>{g.nombre}</a> ({g.canciones.length})</h2>
+      <h2><a href={ruta(`/secciones/${g.id}/`)}>{g.nombre}</a> ({g.canciones.length})</h2>
       <ul>
         {g.canciones.map(c => (
-          <li><a href={`/canciones/${c.id}/`}>{c.data.titulo}</a> — {c.data.autor}</li>
+          <li><a href={ruta(`/canciones/${c.id}/`)}>{c.data.titulo}</a> — {c.data.autor}</li>
         ))}
       </ul>
     </section>
@@ -52,7 +53,7 @@ const sinSeccion = canciones.filter(c => !c.data.seccion?.length).sort(porTitulo
       <h2>Sin sección ({sinSeccion.length})</h2>
       <ul>
         {sinSeccion.map(c => (
-          <li><a href={`/canciones/${c.id}/`}>{c.data.titulo}</a> — {c.data.autor}</li>
+          <li><a href={ruta(`/canciones/${c.id}/`)}>{c.data.titulo}</a> — {c.data.autor}</li>
         ))}
       </ul>
     </section>

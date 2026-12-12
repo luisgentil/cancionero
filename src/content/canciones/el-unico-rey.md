@@ -35,13 +35,13 @@ toda la g[G]loria al Señor.
 
 Y a[F] ti toda la a[C]lab[E]anza, todo el [D]poder y el honor, 
 toda la g[G]loria al Señor.
-{guitarra sorda }
+{comment: guitarra sorda}
 Y a[F] ti toda la a[C]lab[E]anza, todo el [D]poder y el honor, 
 toda la g[G]loria al Señor.
 
-{guitarra sorda }
+{comment: guitarra sorda}
 Y a[F] ti toda la a[C]lab[E]anza, todo el [D]poder y el honor, 
 toda la g[G]loria al Señor.
 
-{sin pausa }
+{comment: sin pausa}
 **T[C]ú el único R[A]ey...   	[C]**Tú el únic[A]o Rey…

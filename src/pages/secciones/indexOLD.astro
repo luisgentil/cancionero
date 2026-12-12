@@ -1,4 +1,5 @@
 ---
+import { ruta } from '../../utils/ruta';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slugify';
@@ -12,7 +13,7 @@ const secciones = [...new Set(
   <h1>Secciones</h1>
   <ul>
     {secciones.map(s => (
-      <li><a href={`/secciones/${slugify(s)}/`}>{s}</a></li>
+      <li><a href={ruta(`/secciones/${slugify(s)}/`)}>{s}</a></li>
     ))}
   </ul>
 </Base>

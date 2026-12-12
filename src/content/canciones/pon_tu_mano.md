@@ -31,21 +31,17 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html
 numeroPapel: ""
 ---
 [D]Pon tu  mano en la mano de aquel
-              LA     +7
- que te da la mano
+ que te da la [A]mano [A7]
  pon tu [Em]mano en la mano de aq[A]uel
- +7       RE  SOL  RE
- que te dice ven
+ [A7]que te dic[D]e ve[G]n [D]
  Él se[D7]rá tu ami[G]go para la etern[Gm]idad,
  Pon tu [D]mano en la mano de aquel [A]
  [D]que t[G]e dice [D]ven.
 
  [D]Pon tus ojos en los ojos de aquel 
-              LA     +7
- que te está mirando,
+ que te está m[A]irando, [A7]
  Pon tus[Em] ojos el los ojos de [A]aquel 
- +7       RE  SOL  RE
- que te dice ven.
+ [A7]que te dic[D]e ve[G]n. [D]
 
  Él se[D7]rá tu ami[G]go para la etern[Gm]idad,
  Pon tu [D]mano en la mano de aquel [A]

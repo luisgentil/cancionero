@@ -12,7 +12,7 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: ""
 ---
-Intro: SOL  lam  RE7  SOL  (x2)
+{comment: Intro: G Am D7 G (x2)}
 Cejilla: 1er traste
 
 [G]Llévame contigo a todos [Am]lados,

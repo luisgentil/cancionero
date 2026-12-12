@@ -42,8 +42,7 @@ numeroPapel: ""
    [C]Dame tu [G]mano y [F]lléva[G]me.
    [F]Cambia mi pan [G]en tu carne
    [C]y mi vino en[A] tu sangre,
-      FA         SOL    DO 7
-   y a mí, Señor, renuévame,
+   y a[F] mí, Señor,[G] renuév[C7]ame,
    [F]límpiame[G] y sálv[C]ame.
 
 [C]Y esto que[G] te doy, n[F]o solo yo S[G]eñor.

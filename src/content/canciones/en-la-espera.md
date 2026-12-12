@@ -12,25 +12,20 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/en-la
 numeroPapel: ""
 ---
 En la e[C]spera de que v[F]engas oh Seño[C]r
-     FA             SOL            DO - 7
- Preparamos esta ofrenda bajo el sol
+ Prep[F]aramos esta ofr[G]enda bajo el so[C]l [C7]
  Bajo el[F] sol que nos an[G]uncia
  La pron[C]ta lleg[Em]ada tuy[Am]a
-       FA             SOL     DO add9  mim7
- Preparamos nuestro corazón.
+ Prepar[F]amos nuestro co[G]razón. [Cadd9][Em7]
 
  Con el [C]trigo el traji[F]n de una jorn[C]ada
-     FA             SOL            DO - 7
- Con el vino la alegria y el amor
+ Con [F]el vino la aleg[G]ria y el amor [C][C7]
  Toma nu[F]estras esperanz[G]as
  Sacrifi[C]cios y [Em]alabanz[Am]as
-       FA             SOL     DO add9  mim7
- Que sean gratos a tu corazon.
+ Que se[F]an gratos a tu [G]corazon. [Cadd9][Em7]
 
  Y RE[F]CIBE OH DIOS MI [G]VIDA
  QUE LA T[C]RAIGO A[Em]QUI REN[Am]DIDA
-         FA       SOL   DO - 7
- Y TRANSFORMALA EN TU AMOR.
+ Y TRANSF[F]ORMALA EN[G] TU AM[C]OR. [C7]
 
  En la noche que aun cubre a nuestro mundo
  Preparamos esta ofrenda en oración

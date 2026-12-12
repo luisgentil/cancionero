@@ -16,8 +16,7 @@ numeroPapel: ""
  [F]como nadie [C]amó jamás.
 
  Él nos guía como estrellas
-          re       SOL +7
- cuando no existe la luz.
+ cuando no[D] existe l[G]a lu[G7]z.
  [C]Él nos da todo su a[C7]mor 
  mientras la f[F]racción de[C]l pan,
  es el pan de la amis[G]tad, 
@@ -38,8 +37,7 @@ numeroPapel: ""
  como n[F]adie amó ja[C]más.
 
  Sus paisanos le creían
-     re       SOL +7
- hijo de un trabajador.
+ hijo[D] de un tr[G]abaj[G7]ador.
  [C]Como todos, él tamb[C7]ién, 
  gan[F]ó el pan c[C]on su sudor
  y con[G]oce la fatiga y el [F]dol[C]or.
@@ -48,8 +46,7 @@ numeroPapel: ""
  [F]como nadie [C]amó jamás.
 
  Él reúne a los hombres
-          re         SOL +7
- y les da a vivir su amor.
+ y les da [D]a vivir su [G]amor[G7].
  [C]Los cristianos todo[C7]s ya 
  miembros de[F] su cuerpo[C] son,
 nadie puede sepa[G]rarles 
@@ -59,8 +56,7 @@ de s[F]u A[C]mor.
 [F]como nadie [C]amó jamás.
 
 Su a-mor era tan grande
-      re       SOL +7
-que murió en una cruz.
+que mu[D]rió en un[G]a cr[G7]uz.
 [C]Su amor era tan fue[C7]rte 
 [F]que la mue[C]rte triunfó,
  y dejó la tumba[G] libre y ven[F]ced[C]or.

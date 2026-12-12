@@ -21,8 +21,7 @@ numeroPapel: ""
 [D]Nos estamos prepar[A]ando 
 [B]para redimir al mund[F#]o 
 [G]y a ese hombre tan escl[D]avo de sí
-LA                 RE-LA
-que forma la sociedad.
+[A]que forma la socied[D]ad. [A]
 
 [D]SOMOS IGLESI[A]A JOVEN 
 TRATAMOS DE TRANS[B]FORMAR 

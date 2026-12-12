@@ -23,8 +23,7 @@ numeroPapel: ""
 [D]VEN, ESPÍR[Bm]ITU DE[D] DIOS, 
  SOBR[A]E MÍ,
  ME A[G]BRO A TU PRE[Bm]SENCIA,
-     SOL      RE     LA-FA#7
- CAMBIARÁS MI CORAZÓN.
+ CAMB[G]IARÁS MI [D]CORAZÓN[A]. [F#7]
  VEN, ESP[Bm]ÍRITU [D]DE DIOS, 
  SOBR[A]E MÍ, (sobre mí)
  ME A[G]BRO A TU PRE[Bm]SENCIA,

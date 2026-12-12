@@ -1,11 +1,12 @@
 ---
+import { ruta } from '../utils/ruta';
 import Navigation from "./Navigation.astro";
 import Menu from "./Menu.astro";
 ---
 
 <header>
     <nav>
-        <a href="/" class="brand">Cancionero</a>
+        <a href={ruta("/")} class="brand">Cancionero</a>
         <Menu />
         <Navigation />
     </nav>

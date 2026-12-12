@@ -18,16 +18,14 @@ Dios d[E]e toda la creación
 por ha[C]bernos rega[A]lado su a[D]mor.
 Su bond[B]ad y su perdón, 
 y su g[E]ran fidelidad
-        DO            RE          SOL  +7
-por los siglos de los siglos durarán.
+por los [C]siglos de los [D]siglos durar[G]án. [G7]
 
 EL ES[C]PÍRITU DE[D7] DIOS  
 HOY ES[G]TÁ SOBRE [E]MÍ
 [C]ÉL ES QUIEN ME HA U[D]NGIDO  
 PARA PROCLAM[B7]AR
 [C]LA BUENA N[D]UEVA 
-        SOL-si-mi
-A LOS MÁS POBRES
+A LOS MÁ[G]S PO[B]BRE[E]S
 [C]LA GRACIA DE[D] SU SALVA[D]CIÓN. ([G]BIS)
 
 [G]Enviado con poder 
@@ -35,13 +33,11 @@ y en el nomb[E]re de Jesús,
 a sana[C]r a los enf[A]ermos de[D]l dolor,
 a los ciegos[B] dar visión, 
 a los [E]pobres la verdad
-            DO        RE          SOL +7
-y a los presos y oprimidos, libertad.
+y a los pres[C]os y oprim[D]idos, libert[G]ad. [G7]
 
 [G]Con la fuerza de su amor 
 y de l[E]a Resurrección
 anunci[C]amos: llegó[A] ya la R[D]edención,
 que ni el mi[B]edo ni el temor, 
 ni la [E]duda o la opresión
-      DO            RE       SOL  +7
-borrarán la paz de nuestro corazón.
+borrar[C]án la paz de n[D]uestro co[G]razón[G7].

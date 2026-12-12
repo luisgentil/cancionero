@@ -1,3 +1,4 @@
+import { ruta } from '../utils/ruta';
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 
@@ -6,14 +7,14 @@ export async function GET(context) {
     (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
   );
   return rss({
-    title: 'Cancionero de Astro',
-    description: 'Canciones',
+    title: 'Cancionero coro Parroquia de Castilleja de la Cuesta',
+    description: 'Canciones de Misa y otras.',
     site: context.site,
     items: posts.map(post => ({
       title: post.data.title,
       pubDate: post.data.pubDate,
       description: post.data.description,
-      link: `/posts/${post.id}/`,
+      link: ruta(`/posts/${post.id}/`),
     })),
     customData: `<language>es-ES</language>`,
   });

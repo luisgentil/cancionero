@@ -4,6 +4,7 @@ import Footer from "../components/Footer.astro";
 import "../styles/global.css";
 
 const { titulo, descripcion } = Astro.props;
+const GA_ID = 'G-ESLVX1YL44';
 ---
 
 <html lang="es">
@@ -12,6 +13,14 @@ const { titulo, descripcion } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {descripcion && <meta name="description" content={descripcion} />}
     <title>{titulo}</title>
+    <!-- Google Analytics 4 (gtag.js) -->
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>
+    <script is:inline define:vars={{ GA_ID }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', GA_ID);
+    </script>
   </head>
   <body>
     <Header />
