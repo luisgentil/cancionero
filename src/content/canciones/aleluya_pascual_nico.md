@@ -8,7 +8,7 @@ descripcion: "'Aleluya Pascual' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "pascua"
 
-urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_cantara.html"
+urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_pascual_nico.html"
 numeroPapel: ""
 ---
 [D]Aleluya[A], alelu[Bm]ya,
