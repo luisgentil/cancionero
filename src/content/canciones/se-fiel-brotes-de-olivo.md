@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/se-fiel-brotes-de-olivo.html"
+numeroPapel: ""
 ---
 [C]Sé fi[D]el a la ver[G]dad. 
 [C]Sigue a[Em] tu cora[D]zón.

@@ -12,6 +12,7 @@ palabrasClave:
   - "vigilia pascual"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/gloria_alrededor.html"
+numeroPapel: ""
 ---
 [E7]Gloria a D[A]ios en el C[C#m]ielo,
  [Bm]y en la tierra p[E]az a los

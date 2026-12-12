@@ -11,6 +11,7 @@ palabrasClave:
   - "pentecostés"
   - "tiempo ordinario"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/bendigamos_al_senor.html"
+numeroPapel: ""
 ---
 Bendig[G]amos al Señor, 
 Dios d[E]e toda la creación

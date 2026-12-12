@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/postrado_cruz.html"
+numeroPapel: ""
 ---
 [D]Postrado ante la cruz en la que ha[F]s m[A]uer[D]to
  [F]y a la que yo también te he cond[C]enad[F]o

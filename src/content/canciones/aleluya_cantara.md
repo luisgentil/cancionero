@@ -11,6 +11,7 @@ palabrasClave:
   - "brotes de olivo"
   - "dos voces"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_cantara.html"
+numeroPapel: ""
 ---
 [G]Alelu[C]ya can[D7]tará [G]
 quien perd[C]ió [D7]la espera[G]nza

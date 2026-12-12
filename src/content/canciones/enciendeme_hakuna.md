@@ -9,6 +9,7 @@ descripcion: "'Enciéndeme' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "juveil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/enciendeme_hakuna.html"
+numeroPapel: ""
 ---
 [D]Hoy quiero, Señor, 
 ponerlo [G]todo en tu presencia,

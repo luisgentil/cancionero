@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 MI     LA      SI7- MI
 Santo, santo, Hosanna.  (Bis)

@@ -9,6 +9,7 @@ descripcion: "'Maranathá Ven Señor No Tardes' letra y acordes, letras de canci
 palabrasClave:
   - "Adviento"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [C]Se escu[Em7]cha una[Am] voz que [Dm7]clama en [F]el de[G]sierto
 [E]Preparen lo[Am]s camin[Dm7]os all[F]anen sus[G] senderos

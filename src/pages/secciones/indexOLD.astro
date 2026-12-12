@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { slugify } from '../../utils/slugify';
+
+const canciones = await getCollection('canciones');
+const secciones = [...new Set(
+  canciones.flatMap(c => c.data.seccion ?? [])
+)].sort();
+---
+<Base titulo="Secciones">
+  <h1>Secciones</h1>
+  <ul>
+    {secciones.map(s => (
+      <li><a href={`/secciones/${slugify(s)}/`}>{s}</a></li>
+    ))}
+  </ul>
+</Base>

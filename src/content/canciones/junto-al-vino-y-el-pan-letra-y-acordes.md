@@ -12,6 +12,7 @@ palabrasClave:
   - "Salesiano"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/junto-al-vino-y-el-pan-letra-y-acordes.html"
+numeroPapel: ""
 ---
 [D]JUNTO AL VINO AL PAN
  YO TE [F#m]TRAIGO MI VOZ,

@@ -2,13 +2,16 @@
 import Base from './Base.astro';
 const { frontmatter } = Astro.props;
 ---
-<Base pageTitle={frontmatter.title}>
-  <p><em>{frontmatter.description}</em></p>
-  <p>{frontmatter.pubDate.toString().slice(0,10)}</p>
+<Base titulo={frontmatter.title}>
+  <h1>{frontmatter.title}</h1>
+  {frontmatter.description && <p><em>{frontmatter.description}</em></p>}
+  <p>{new Date(frontmatter.pubDate).toISOString().slice(0, 10)}</p>
 
-  <p>Escrito por: {frontmatter.author}</p>
+  {frontmatter.author && <p>Escrito por: {frontmatter.author}</p>}
 
-  <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt} />
+  {frontmatter.image && <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt ?? ''} />}
+  
+  <slot />
 
   <div class="tags">
     {frontmatter.tags.map((tag: string) => (
@@ -16,7 +19,6 @@ const { frontmatter } = Astro.props;
     ))}
   </div>
 
-  <slot />
 </Base>
 <style>
   a {

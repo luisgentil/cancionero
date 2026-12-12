@@ -12,6 +12,7 @@ palabrasClave:
   - "Oración"
   - "Taizé"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/laudemus_deum.html"
+numeroPapel: ""
 ---
 [G]Laudemus[Em] Deum  [C]
  [Am]qui nos cre[D]avit, 

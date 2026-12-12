@@ -25,6 +25,7 @@ palabrasClave:
   - "infantil"
   - "salmo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [D]QUE ALEGRÍA CUANDO ME D[Bm]IJERON:
 “[Em]¡VAMOS A LA CASA DEL SE[A7]ÑOR!”

@@ -9,6 +9,7 @@ palabrasClave:
   - "Acción de gracias"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hoy_senor_te_damos_gracias.html"
+numeroPapel: ""
 ---
 HOY SE[E]ÑOR TE DAMOS GRACIAS 
 POR LA [B7]VIDA, LA TIERRA Y EL[E] SOL 

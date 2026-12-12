@@ -15,6 +15,7 @@ palabrasClave:
   - "bautismo"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/el_agua_del_senor.html"
+numeroPapel: ""
 ---
 [E]EL AGUA DEL SEÑOR 
  SANÓ MI ENFER[C#m]MEDAD, 

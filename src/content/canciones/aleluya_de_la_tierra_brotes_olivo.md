@@ -10,6 +10,7 @@ palabrasClave:
   - "brotes de olivo"
   - "dos voces"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_de_la_tierra_brotes_olivo.html"
+numeroPapel: ""
 ---
 [E]¿Quién quiere resucit[A]ar
 a e[B]ste mundo que se [E]muere?

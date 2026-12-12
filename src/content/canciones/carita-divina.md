@@ -9,6 +9,7 @@ descripcion: "'Carita divina' letra y acordes, vilancicos y letras de canciones 
 palabrasClave:
   - "navidad"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/carita-divina.html"
+numeroPapel: ""
 ---
 [E]Envidia tiene la [F]fuente del color
  De[G] su ca[F]rita div[E]ina, d[G]e su ca[F]rita div[E]ina

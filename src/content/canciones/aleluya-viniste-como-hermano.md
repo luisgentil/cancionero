@@ -9,6 +9,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya-viniste-como-hermano.html"
+numeroPapel: ""
 ---
 [G]ALEL[Em]UYA, [C]ALELU[D]YA,
 [G]ALEL[Em]UYA,[A7] ALELU[D]YA,

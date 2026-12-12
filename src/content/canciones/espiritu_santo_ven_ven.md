@@ -2,8 +2,7 @@
 titulo: "Espíritu Santo, ven"
 autor: "Ricardo Mishler"
 seccion:
-  - "Antífonas" 
-  - "Salmos"
+  - "Antífonas - Salmos"
   - "Comunión"
 youtube: "https://youtu.be/yjrW2kVA-po"
 fecha: 2019-05-17
@@ -16,6 +15,7 @@ palabrasClave:
   - "pentecostés"
   - "espíritu santo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/espiritu_santo_ven_ven.html"
+numeroPapel: ""
 ---
 ESPÍ[E]RITU SANTO VEN, VEN;
  ESPÍRITU SANTO V[B7]EN, VEN;

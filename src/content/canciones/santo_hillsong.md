@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo_hillsong.html"
+numeroPapel: ""
 ---
 [D]Santo, Santo, S[Bm]anto,
 [D]Santo es el Señ[Bm]or.

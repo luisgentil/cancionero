@@ -29,6 +29,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/preparad-el-camino-al-senor.html"
+numeroPapel: ""
 ---
 [G]PREPA[C]RAD EL CAM[C]INO AL S[D7]EÑOR
  [G]Y ESCUC[C]HAD LA PA[G]LABR[C]A DE[D7] DIO[G]S.

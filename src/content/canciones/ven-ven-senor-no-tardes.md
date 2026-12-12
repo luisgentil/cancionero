@@ -25,6 +25,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ven-ven-senor-no-tardes.html"
+numeroPapel: ""
 ---
 V[D]EN, VEN, SEÑOR, NO TARDES,
  [Em]VEN, VEN QUE [A7]TE ESPER[D]AMOS

@@ -27,6 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/reunidos-en-el-nombre-del-senor-letra-acordes.html"
+numeroPapel: ""
 ---
 R[G]eunidos en el[C] nombre del [G]Señor
  que nos [E]ha congre[A7]gado ante su alt[D]ar,

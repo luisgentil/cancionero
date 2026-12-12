@@ -23,6 +23,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/somos-pueblo-que-camina-letra-acordes.html"
+numeroPapel: ""
 ---
 S[A]omos un pu[E7]eblo que ca[F#m]mina
  y juntos cam[D]inando, podremos alca[E7]nzar

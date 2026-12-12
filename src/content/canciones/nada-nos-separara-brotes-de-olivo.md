@@ -15,6 +15,7 @@ palabrasClave:
   - "Infantil"
   - "Jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/nada-nos-separara-brotes-de-olivo.html"
+numeroPapel: ""
 ---
 [C]Nada nos sep[F]ara[C]rá, [F][G]
  [C]nada nos sep[F]ara[C]rá, [F][G]

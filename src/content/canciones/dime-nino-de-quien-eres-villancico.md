@@ -9,6 +9,7 @@ palabrasClave:
   - "navidad"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/dime-nino-de-quien-eres-villancico.html"
+numeroPapel: ""
 ---
 {comment: (RE - DO - RE - SOL)}
  [G]Dime niño de quién eres

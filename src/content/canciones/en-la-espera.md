@@ -9,6 +9,7 @@ descripcion: "'En la espera' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "pan y vino"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/en-la-espera.html"
+numeroPapel: ""
 ---
 En la e[C]spera de que v[F]engas oh Seño[C]r
      FA             SOL            DO - 7

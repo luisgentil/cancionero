@@ -25,6 +25,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/pan-de-vida.html"
+numeroPapel: ""
 ---
 [E]TÚ E[B7]RES SEÑ[E]OR 
 EL PAN D[A]E V[E]IDA[B7], [E]

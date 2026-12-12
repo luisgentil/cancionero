@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/no_adoreis_a_nadie.html"
+numeroPapel: ""
 ---
 No a[C]doréis a nadie, a[F] nad[G]ie más que a [C]Él.
 No a[E]doréis a nadie, a[F] nadie más que a[G] Él.

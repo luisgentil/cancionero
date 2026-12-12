@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [A]El aire que resp[E]iro,
 e[G]l pan que me ali[D]menta,

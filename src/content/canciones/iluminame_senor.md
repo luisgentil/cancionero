@@ -10,6 +10,7 @@ palabrasClave:
   - "Pascua"
   - "Pentecostés"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [Dm]Ilumíname, Señor, con tu Espír[A]itu.
 Transfórmame, [A7]Señor, con tu Esp[Dm]íritu.

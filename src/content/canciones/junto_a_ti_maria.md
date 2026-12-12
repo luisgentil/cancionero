@@ -10,6 +10,7 @@ palabrasClave:
   - "Tiempo Ordinario"
   - "Iglesia"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/junto_a_ti_maria.html"
+numeroPapel: ""
 ---
 [C]Junto a ti Mar[G]ía
  como n[Am]iño quie[Em]ro estar,

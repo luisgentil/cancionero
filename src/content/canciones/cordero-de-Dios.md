@@ -10,6 +10,7 @@ palabrasClave:
   - "tiempo ordinario"
 
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [A]Cordero de Dios que [E]quitas el pe[D]cado del [A]mundo,
 ten pi[D]edad de[E7] nos[A]otros, ten p[B]iedad de no[E]sotros.

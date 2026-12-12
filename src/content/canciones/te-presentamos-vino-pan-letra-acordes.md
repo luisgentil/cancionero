@@ -23,6 +23,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/te-presentamos-vino-pan-letra-acordes.html"
+numeroPapel: ""
 ---
 [D]Te presen[F#]tamos el [G]vino y e[D]l pan
  [G]Bendito [D]seas por [A7]siempre [D]señor.

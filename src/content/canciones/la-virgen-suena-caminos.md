@@ -14,6 +14,7 @@ palabrasClave:
   - "Navidad"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/la-virgen-suena-caminos.html"
+numeroPapel: ""
 ---
 [E]La Virgen s[A]ueña cami[E]nos,
     está a la espera[B7];

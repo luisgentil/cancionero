@@ -13,6 +13,7 @@ palabrasClave:
   - "pascua"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/alma-misionera-letra-y-acordes.html"
+numeroPapel: ""
 ---
 [E]Señor, toma mi vida [A]nueva
    Antes de que la e[E]spera, 

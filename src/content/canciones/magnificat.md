@@ -11,6 +11,7 @@ palabrasClave:
   - "María"
   - "ENS"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/magnificat.html"
+numeroPapel: ""
 ---
 [D]MAGNIFI[G]CAT, MA[A7]GNIFICA[D]T, MAGNIFICA[G]T,
 ANIMA [A7]MEA DOMINUM. [D]

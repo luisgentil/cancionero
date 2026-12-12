@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [C]¿Qué te puedo [G7]dar 
  que no me[F] hayas dado [C]Tú?

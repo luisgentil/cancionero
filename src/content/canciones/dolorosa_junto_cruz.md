@@ -14,6 +14,7 @@ palabrasClave:
   - "via crucis"
   - "maría"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/dolorosa_junto_cruz.html"
+numeroPapel: ""
 ---
 [Em]DOLORO[C]SA, [D]DE PIE, [G]JUNTO A LA CRUZ.
  [Am]TU CON[B7]OCES N[Em]UESTRAS PENAS,

@@ -11,6 +11,7 @@ palabrasClave:
   - "Pascua"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hoy_el_senor_resucito.html"
+numeroPapel: ""
 ---
 [C]Hoy el Señor resucitó
 y de la muerte nos li[G]bró.

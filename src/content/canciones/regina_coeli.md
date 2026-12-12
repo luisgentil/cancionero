@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "maría"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/regina_coeli.html"
+numeroPapel: ""
 ---
 [D]Regina caeli, l[G]aetare, a[A]llel[Bm]uia.
  Q[D]uia quem mer[G]uisti por[Bm]tare, alle[Em]luia[A7]. [D]

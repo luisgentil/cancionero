@@ -10,6 +10,7 @@ palabrasClave:
   - "María"
   - "Jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 Intro: SOL  lam  RE7  SOL  (x2)
 Cejilla: 1er traste

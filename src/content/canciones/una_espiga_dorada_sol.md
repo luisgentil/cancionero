@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/una_espiga_dorada_Sol.html"
+numeroPapel: ""
 ---
 [D]Una espiga do[G]rada por el S[D]ol,
 el racimo que co[A7]rta el viñador,

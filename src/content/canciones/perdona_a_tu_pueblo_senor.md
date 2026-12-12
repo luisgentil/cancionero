@@ -24,6 +24,7 @@ palabrasClave:
   - "cancionero"
   - "católico"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/perdona_a_tu_pueblo_senor.html"
+numeroPapel: ""
 ---
 [Em]Perdona a tu [Am]pueblo, Señ[Bm]or,
     perd[Am]ona a tu pu[Em]eblo.

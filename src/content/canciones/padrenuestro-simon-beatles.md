@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [A]Padre nuestro, Tú que es[G]tás
 en los que aman la ve[A]rdad:

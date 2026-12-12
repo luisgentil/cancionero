@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/tan_cerca.html"
+numeroPapel: ""
 ---
 DO   SOL     DO +7
   TAN CERCA DE MÍ,

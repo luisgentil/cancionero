@@ -10,9 +10,10 @@ palabrasClave:
   - "infantil"
   - "maría"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/dijiste-si.html"
+numeroPapel: "75"
 ---
 Intro:
-{comment: RE  SOL  RE  LA}
+[D] . [G] . [D] . [A] 
 
 Dijiste [D]"sí" y la tierra estalló d[G]e alegría.
 Dijiste [A]"sí" y en tu vientre latía [D]divina la Sal[A]vación.
@@ -42,5 +43,5 @@ en tus labios alumbra ya [B7]el sol.
 
 Mar[E]ía, la doncella que Dios prome[C#m]tía,
 un volcán de ternura d[A]ivina,
-       fa#m             SI7   (Bis: fa#m - SI7 - MI)
-primavera de un Dios REdentor.
+primave[F#]ra de un Dios Re[B7]dentor.
+(Bis: [F#] - [B7] - [E])

@@ -27,6 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [C]Paz, Señor, en el ci[G]elo y la tierra,
 [A]paz, Señor, en las olas[E] del mar,

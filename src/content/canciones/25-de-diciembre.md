@@ -9,6 +9,7 @@ descripcion: "'25 de diciembre' letra y acordes, letras de villancicos para las 
 palabrasClave:
   - "navidad"
   - "infantil"
+numeroPapel: ""
 ---
 [Am]Veinticinco [E]de Diciembre,
   [Am]fun, f[E]un, f[Am]un.

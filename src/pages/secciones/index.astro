@@ -3,16 +3,58 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { slugify } from '../../utils/slugify';
 
+// Orden litúrgico de tu índice original (el alfabético pondría "Aleluya" primero)
+const ORDEN = [
+  'Entrada', 'Perdón', 'Gloria', 'Antífonas - Salmos', 'Aleluya', 'Ofertorio',
+  'Santo', 'Padrenuestro', 'Paz', 'Comunión', 'Acción de gracias', 'María',
+  'Salida', 'Procesión', 'Oración', 'Villancicos', 'Festividades',
+];
+
 const canciones = await getCollection('canciones');
-const secciones = [...new Set(
-  canciones.flatMap(c => c.data.seccion ?? [])
-)].sort();
+const porTitulo = (a, b) => a.data.titulo.localeCompare(b.data.titulo, 'es');
+
+const presentes = [...new Set(canciones.flatMap(c => c.data.seccion ?? []))];
+const secciones = [
+  ...ORDEN.filter(s => presentes.includes(s)),
+  ...presentes.filter(s => !ORDEN.includes(s)).sort(),
+];
+
+const grupos = secciones.map(nombre => ({
+  nombre,
+  id: slugify(nombre),
+  canciones: canciones.filter(c => (c.data.seccion ?? []).includes(nombre)).sort(porTitulo),
+}));
+
+const sinSeccion = canciones.filter(c => !c.data.seccion?.length).sort(porTitulo);
 ---
 <Base titulo="Secciones">
-  <h1>Secciones</h1>
-  <ul>
-    {secciones.map(s => (
-      <li><a href={`/secciones/${slugify(s)}/`}>{s}</a></li>
+  <h1>Canciones por secciones</h1>
+
+  <p>
+    {grupos.map((g, i) => (
+      <>{i > 0 && ' · '}<a href={`#${g.id}`}>{g.nombre}</a></>
     ))}
-  </ul>
+  </p>
+
+  {grupos.map(g => (
+    <section id={g.id}>
+      <h2><a href={`/secciones/${g.id}/`}>{g.nombre}</a> ({g.canciones.length})</h2>
+      <ul>
+        {g.canciones.map(c => (
+          <li><a href={`/canciones/${c.id}/`}>{c.data.titulo}</a> — {c.data.autor}</li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {sinSeccion.length > 0 && (
+    <section id="sin-seccion">
+      <h2>Sin sección ({sinSeccion.length})</h2>
+      <ul>
+        {sinSeccion.map(c => (
+          <li><a href={`/canciones/${c.id}/`}>{c.data.titulo}</a> — {c.data.autor}</li>
+        ))}
+      </ul>
+    </section>
+  )}
 </Base>

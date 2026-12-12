@@ -27,6 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santa-maria-camino.html"
+numeroPapel: ""
 ---
 [A]Mientras r[F#]ecorres la[D] vid[A]a, 
  [E]tú nunc[D]a solo [A]estás,

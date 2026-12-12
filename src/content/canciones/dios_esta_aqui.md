@@ -9,6 +9,7 @@ descripcion: "'Dios está aquí' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/dios_esta_aqui.html"
+numeroPapel: ""
 ---
 [C]Dios e[G]stá aq[A]uí,
 tan [F]cierto como el aire [G]que res[C]piro[C7],

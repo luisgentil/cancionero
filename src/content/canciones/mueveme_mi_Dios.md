@@ -12,6 +12,7 @@ palabrasClave:
   - "Alabanza"
   - "Ixcís"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/mueveme_mi_Dios.html"
+numeroPapel: ""
 ---
 [G]Muéveme, mi D[C]ios, hacia [G]ti.
  Que no me mu[C]evan los hil[D]os de este mun[Em]do.

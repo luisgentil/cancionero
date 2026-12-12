@@ -13,6 +13,7 @@ palabrasClave:
   - "pentecostés"
   - "espíritu santo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/espiritu_de_dios_venezolano.html"
+numeroPapel: ""
 ---
 [A]Espíritu de[D] Dios,  llena [C]mi vida,
  llena mi[Bb] alma, [G]llena mi s[A]er.

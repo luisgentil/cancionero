@@ -10,6 +10,7 @@ palabrasClave:
   - "villancico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ay-del-chiquirritin.html"
+numeroPapel: ""
 ---
 Y DE[E]L CHIQUIRRITÍN, CHIQUIRRIQUITÍN
  METIDITO ENTRE PA[B7]JAS

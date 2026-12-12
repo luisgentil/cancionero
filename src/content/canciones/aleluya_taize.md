@@ -13,6 +13,7 @@ palabrasClave:
   - "navidad"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_taize.html"
+numeroPapel: ""
 ---
 [C]Aleluya,[Em] alelu – a[F]leluy[C]a
  [F]aleluy[C]a, [D7]aleluy[G]a

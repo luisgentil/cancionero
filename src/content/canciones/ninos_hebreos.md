@@ -27,6 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ninos_hebreos.html"
+numeroPapel: ""
 ---
 Los[Em] niños hebreos, llevando [D]ramos de o[G]livo 
  [Am]salieron al encu[Em]entro del Se[F#]ñor aclama[B7]ndo 

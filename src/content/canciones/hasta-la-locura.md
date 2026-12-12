@@ -12,6 +12,7 @@ palabrasClave:
   - "pascua"
   - "Entrega"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hasta-la-locura.html"
+numeroPapel: ""
 ---
 [D]Me puede faltar todo en la[G] vida, m[A]e puede faltar [D]hasta la vida;
 per[F#]o nunca quiero que me [Bm]falte, el deseo de a[G]marte h[A]asta el fi[D]nal. 

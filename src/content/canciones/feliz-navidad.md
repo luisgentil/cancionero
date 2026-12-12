@@ -10,6 +10,7 @@ palabrasClave:
   - "navidad"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/feliz-navidad.html"
+numeroPapel: ""
 ---
 Feliz Nav[G]idad[A], Feliz Navid[D]ad,
  Feliz [G]Navidad,

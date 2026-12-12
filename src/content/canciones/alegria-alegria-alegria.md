@@ -8,6 +8,7 @@ descripcion: "'Alegría, alegría, alegría' letra y acordes, letras de cancione
 palabrasClave:
   - "navidad"
   - "infantil"
+numeroPapel: ""
 ---
 [A]Esta noche nace el Niño 
  yo no [E]tengo que lleva[A]rle

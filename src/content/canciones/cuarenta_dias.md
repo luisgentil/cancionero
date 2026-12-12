@@ -11,6 +11,7 @@ palabrasClave:
   - "gestos"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/cuarenta_dias.html"
+numeroPapel: ""
 ---
 [D]Cuarenta [A]días camin[D]ando ¡Cuaresma!
  [G]hacia la P[Em]ascua de J[A]esús.

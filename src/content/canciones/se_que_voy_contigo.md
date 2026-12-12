@@ -25,6 +25,7 @@ palabrasClave:
   - "católico"
   - "juvenil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/se_que_voy_contigo.html"
+numeroPapel: ""
 ---
 [G]SÉ QUE VOY CONTIGO, 
 [D]SÉ QUE ME ACOMP[C]AÑAS,

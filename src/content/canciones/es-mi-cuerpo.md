@@ -10,6 +10,7 @@ palabrasClave:
   - "católico"
   - "eucaristía"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/es-mi-cuerpo.html"
+numeroPapel: ""
 ---
 [C]1  El Señor Dios nos amó  
  [F]como nadie [C]amó jamás.

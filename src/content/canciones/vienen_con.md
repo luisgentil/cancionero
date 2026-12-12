@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vienen_con.html"
+numeroPapel: ""
 ---
 [C]Vienen con alegría, Señor
   SOL                   DO-DO7

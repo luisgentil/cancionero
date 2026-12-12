@@ -9,6 +9,7 @@ descripcion: "'Huracán' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "Jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/huracan_hakuna.html"
+numeroPapel: ""
 ---
 
 [G]Me he hecho tantas pre[D]guntas

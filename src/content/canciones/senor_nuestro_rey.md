@@ -29,6 +29,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/senor_nuestro_rey.html"
+numeroPapel: ""
 ---
 ¡[C]ALELU[F]YA, AL[B7]ELUY[E]A!
  EL SE[C]ÑOR [A7]ES NUESTRO [D]REY[G7].

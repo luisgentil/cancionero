@@ -9,6 +9,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [D]Felices Somos en la pob[C]reza,
   [A#]si en nuestras manos hay amor de [A]Dios.

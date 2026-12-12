@@ -15,6 +15,7 @@ palabrasClave:
   - "pascua"
   - "eucaristía"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/cantemos_amor_amores.html"
+numeroPapel: ""
 ---
 Can[D]temos al a[A7]mor de los a[Bm]mores,
  can[G]temos [Em]al Señ[A7]or.

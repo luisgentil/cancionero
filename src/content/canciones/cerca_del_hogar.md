@@ -11,6 +11,7 @@ palabrasClave:
   - "confianza"
   
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/cerca_del_hogar.html"
+numeroPapel: ""
 ---
 [D]Cerca [G]del hogar, que cal[D]ienta mi a[G]lma
 quiero yo sa[D]ber lo que e[A]n comuni[Bm]dad

@@ -10,6 +10,7 @@ descripcion: "'El único rey' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "cristo rey"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/el-unico-rey.html"
+numeroPapel: ""
 ---
 **T[C]ú el único R[A]ey que tiene que rei[F]nar. 
 El único Se[G]ñor al que voy a al[C]abar.

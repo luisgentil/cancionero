@@ -9,6 +9,7 @@ palabrasClave:
   - "semana Santa"
   - "perdón"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [D]EL AGUA QUE ME[G] DAS
 ME PURIF[B]ICARÁ,

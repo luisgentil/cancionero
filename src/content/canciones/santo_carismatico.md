@@ -27,6 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo_carismatico.html"
+numeroPapel: ""
 ---
 [E]Santo, Santo, Santo, los cielos te proc[B7]laman,
  Santo, Santo, Santo, es nuestro rey[E] Yahveh.

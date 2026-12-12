@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [Dm]Vente a la montaña que allí está el Señ[D7]or, 
 [G]seguro has de verlo muy cerca de[Dm] ti,

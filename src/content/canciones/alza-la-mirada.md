@@ -8,6 +8,7 @@ descripcion: "'Alza la mirada' letra y acordes, letras de canciones de misa."
 palabrasClave:
   - "papa León XIV"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/alza-la-mirada.html"
+numeroPapel: ""
 ---
 Uh,[Em] uh,[D] uh[G]… uu[C]u, uuh…[D] uh[Em], uh[D], u[G]h… u[C]h… [D]uh,[G] uh.
 

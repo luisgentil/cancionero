@@ -14,6 +14,7 @@ palabrasClave:
   - "Pascua"
   - "Jesús"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus-es-senor-kairoi.html"
+numeroPapel: ""
 ---
 [C]Jesús es, [F]Jesús es S[C]eño[G7]r,
  [F]Jesús es,[G] Jesús es [C]Señ[A]or, 

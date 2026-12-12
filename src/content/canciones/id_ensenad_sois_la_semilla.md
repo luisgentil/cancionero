@@ -10,6 +10,7 @@ palabrasClave:
   - "Misionero"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/id_ensenad_sois_la_semilla.html"
+numeroPapel: ""
 ---
 [C]Sois la [G7]semilla [Am]que ha de crecer,
 sois[Dm] estrella que ha[G7] de brillar,

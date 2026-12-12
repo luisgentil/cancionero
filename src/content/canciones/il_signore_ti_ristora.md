@@ -12,6 +12,7 @@ palabrasClave:
   - "Oración"
   - "Taizé"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/il_signore_ti_ristora.html"
+numeroPapel: ""
 ---
 (Cejilla en el cuarto traste)
  [A]Il Signore [G]ti r[C]istora.

@@ -25,6 +25,7 @@ palabrasClave:
   - "oración"
   - "juvenil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/tu_fidelidad.html"
+numeroPapel: ""
 ---
 [C]Tu fidelidad es [F]grande,
 [Dm]tu fidelidad inc[C]omparable[E] es.

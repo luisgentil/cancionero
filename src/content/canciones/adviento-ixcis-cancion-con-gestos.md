@@ -12,6 +12,7 @@ palabrasClave:
   - "gestos"
   - "Ixcís"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/adviento-ixcis-cancion-con-gestos.html"
+numeroPapel: ""
 ---
 [D]Adviento, [A]Adviento,[Bm] viene el S[G]eñor.
  Prepa[D]remos [A]sus cami[D]nos

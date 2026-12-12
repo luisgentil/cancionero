@@ -12,6 +12,7 @@ palabrasClave:
   - "oración"
   - "dos voces"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/despierta_tu_que_duermes.html"
+numeroPapel: ""
 ---
 [A]¡Desp[D]ierta, t[A]ú que due[D]rmes! 
  Lev[G]ántate de[D] entre los mu[A]ertos,

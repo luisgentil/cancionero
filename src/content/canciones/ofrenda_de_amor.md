@@ -29,6 +29,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ofrenda_de_amor.html"
+numeroPapel: ""
 ---
 (1º traste)
  Por[A] los niños q[D]ue empiezan[E] la vida

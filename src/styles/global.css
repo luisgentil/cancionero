@@ -306,3 +306,84 @@ ul li a {
   font-size: 0.9rem;
   margin-top: 0.5rem;
 }
+
+/* ===== Tarjeta del último post (página de inicio) ===== */
+
+.ultimo-post {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--gris-divisor);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin: 1.5rem 0;
+}
+
+.ultimo-post img {
+  display: block;
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+.ultimo-post .contenido {
+  padding: 1rem;
+}
+
+.ultimo-post .etiqueta {
+  margin: 0 0 0.3rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+}
+
+.ultimo-post h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.3rem;
+}
+
+.ultimo-post .contenido p:last-child {
+  margin: 0;
+}
+
+/* Pantallas anchas: imagen a la izquierda, texto a la derecha */
+@media screen and (min-width: 600px) {
+  .ultimo-post {
+    flex-direction: row;
+  }
+
+  .ultimo-post img {
+    width: 40%;
+    max-height: none;
+  }
+
+  .ultimo-post .contenido {
+    flex: 1;
+  }
+}
+
+/* ===== Canciones a dos columnas en pantallas grandes ===== */
+@media screen and (min-width: 1100px) {
+  /* Solo en la página de una canción: más ancho para que quepan dos columnas */
+  main:has(#cancion-render) {
+    max-width: 1200px;
+  }
+
+  #cancion-render {
+    column-count: 2;
+    column-gap: 3rem;
+  }
+
+  /* Una línea (acordes + letra) nunca se parte entre columnas */
+  #cancion-render .row {
+    break-inside: avoid;
+  }
+
+  /* ===== Modo "sólo letra": oculta los acordes ===== */
+#cancion-render.sin-acordes .chord,
+#cancion-render.sin-acordes .comment {
+  display: none;
+}
+
+}

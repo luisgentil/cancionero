@@ -12,6 +12,7 @@ palabrasClave:
   - "pentescostés"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/el_espiritu_del_senor.html"
+numeroPapel: ""
 ---
 [Bm]EL SEÑOR OS DA[A]RÁ SU ES[Bm]PÍRIT[D]U SANTO,
  YA NO TE[G]MÁIS, AB[A]RID EL CORAZ[D]ÓN, [F#]

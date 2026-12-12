@@ -12,6 +12,7 @@ palabrasClave:
   - "jueves santo"
   - "eucasritía"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/donde_caridad_amor.html"
+numeroPapel: ""
 ---
 DON[A]DE HAY [G]CARIDAD [A]Y AMOR,
  [G]ALLI ESTA EL S[C]EÑOR.

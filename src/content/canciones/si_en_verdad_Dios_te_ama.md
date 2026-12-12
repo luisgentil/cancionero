@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 S[D]I EN VERDAD DIOS TE AMA
 DA LAS PALMAS (PLAS, [A7]PLAS, PLA[D]S).  (Bis)

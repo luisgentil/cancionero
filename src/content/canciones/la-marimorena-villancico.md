@@ -10,6 +10,7 @@ palabrasClave:
   - "Navidad"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/la-marimorena-villancico.html"
+numeroPapel: ""
 ---
 Intro [D] _  [E7] _ [A]
  [A]ANDE, ANDE, ANDE, LA MARIMOR[E]ENA

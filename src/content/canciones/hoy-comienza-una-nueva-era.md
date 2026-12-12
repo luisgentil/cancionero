@@ -13,6 +13,7 @@ palabrasClave:
   - "Infantil"
   - "Dos voces"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hoy-comienza-una-nueva-era.html"
+numeroPapel: ""
 ---
 [Dm]Hoy comi[F]enza una [C]nueva e[Dm]ra,
  las lanzas s[F]e convierten e[C]n pod[Dm]aderas,

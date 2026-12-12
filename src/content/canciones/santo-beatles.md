@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo-beatles.html"
+numeroPapel: ""
 ---
 [C]Santo, santo, Santo, santo, 
  santo es el Se[Em]ñor, [Am]

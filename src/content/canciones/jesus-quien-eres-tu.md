@@ -13,6 +13,7 @@ palabrasClave:
   - "Pascua"
   - "Jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus-quien-eres-tu.html"
+numeroPapel: ""
 ---
 Jes[C]ús, ¿quién eres [A]Tú?, tan pobre al nac[F]er, que mueres en c[G]ruz.
 Tú [C]das Paz al lad[A]rón, inquietas al f[F]iel, prodigas pe[G]rdón.

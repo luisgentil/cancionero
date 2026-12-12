@@ -9,6 +9,7 @@ palabrasClave:
   - "navidad"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/campana-sobre-campana.html"
+numeroPapel: ""
 ---
 [C]Campana sobre[G] campana, [C]y sobre campana una,
  [C]asómate a la [G]ventana, verás al Niñ[C]o en la cuna.

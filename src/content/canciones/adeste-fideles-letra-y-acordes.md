@@ -11,6 +11,7 @@ palabrasClave:
   - "navidad"
   - "villancicos"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/adeste-fideles-letra-y-acordes.html"
+numeroPapel: ""
 ---
 [E]Adeste fid[B]eles
  [E]laeti tr[F#7]iumphant[B]es,

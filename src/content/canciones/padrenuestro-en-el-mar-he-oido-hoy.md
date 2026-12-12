@@ -29,6 +29,7 @@ palabrasClave:
   - "infantil"
   - "padrenuestro"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/padrenuestro-en-el-mar-he-oido-hoy.html"
+numeroPapel: ""
 ---
 En el[G] mar he oído hoy, 
 Señor[E], tu voz que me llamó

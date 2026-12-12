@@ -10,6 +10,7 @@ palabrasClave:
   - "adoración de la cruz"
   - "semana Santa"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/mirad_arbol_cruz.html"
+numeroPapel: ""
 ---
 [D]Mirad el [C]árbol de la c[D]ruz
  donde estuvo cla[C]vada

@@ -13,6 +13,7 @@ palabrasClave:
   - "Taizé"
   - "Alabanza"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/in_te_confido.html"
+numeroPapel: ""
 ---
 (Cejilla en el quinto traste)
  [A]Ooo[F]hhh[Dm]h, [E]

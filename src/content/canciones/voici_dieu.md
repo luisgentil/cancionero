@@ -17,6 +17,7 @@ palabrasClave:
   - "católico"
   - "taizé"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/voici_dieu.html"
+numeroPapel: ""
 ---
 Voici [E]Dieu qui[A] vient [B]à mon s[E]ecours,
  [B]le Se[F#m]igneur avec ce[E]ux q[A]ui me soutie[B]nnent.

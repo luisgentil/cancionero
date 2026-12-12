@@ -26,6 +26,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vamos-a-preparar-el-camino-del-senor-letra-y-acordes.html"
+numeroPapel: ""
 ---
 VA[E]MOS A PRE[B7]PARA[E]R 
  E[B]L CA[E]MINO [B7]DEL S[E]EÑOR.

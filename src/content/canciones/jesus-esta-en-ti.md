@@ -13,6 +13,7 @@ palabrasClave:
   - "Canción con gestos"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus-esta-en-ti.html"
+numeroPapel: ""
 ---
 [C]JESÚS ESTÁ [A]EN TI, ESTÁ E[F]N  MI, 
  ESTÁ EN [G]TODOS MIS H[C]ERMANOS 

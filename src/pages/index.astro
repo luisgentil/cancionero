@@ -1,7 +1,40 @@
 ---
 import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+// Último post: el de pubDate más reciente
+const posts = await getCollection('posts');
+const ultimoPost = [...posts].sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+)[0];
+const post = ultimoPost?.data;
+
+// Última canción: la de `fecha` más reciente (ignora las que no tienen fecha)
+const canciones = await getCollection('canciones');
+const ultimaCancion = canciones
+  .filter(c => c.data.fecha)
+  .sort((a, b) => b.data.fecha!.getTime() - a.data.fecha!.getTime())[0];
 ---
 <Base titulo="Inicio">
   <h1>Cancionero</h1>
-  <p>Bienvenido/a. Consulta el <a href="/canciones/">listado de canciones</a>.</p>
+  <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+  {ultimaCancion && (
+    <p>Última canción añadida:
+      <a href={`/canciones/${ultimaCancion.id}/`}>{ultimaCancion.data.titulo}</a>
+    </p>
+  )}
+
+  {ultimoPost && (
+    <article class="ultimo-post">
+      {post.image?.url && (
+        <img src={post.image.url} alt={post.image.alt ?? ''} loading="lazy" />
+      )}
+      <div class="contenido">
+        <p class="etiqueta">Último post</p>
+        <h2><a href={`/posts/${ultimoPost.id}/`}>{post.title}</a></h2>
+        {post.description && <p>{post.description}</p>}
+      </div>
+    </article>
+  )}
 </Base>

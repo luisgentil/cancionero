@@ -10,6 +10,7 @@ palabrasClave:
   - "salmo"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/el_senor_es_mi_pastor.html"
+numeroPapel: ""
 ---
 EL S[C]EÑOR ES MI PAS[G]TOR NADA ME [Am]FALTA
     EL [F]SEÑOR ES[Dm] MI PAS[G]TOR.

@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo_haendel.html"
+numeroPapel: ""
 ---
 [Am]Santo[Dm], sa[G7]nto, [C]santo [F]es el S[Dm]eñor
  [E7]Dios del uni[Am]verso.

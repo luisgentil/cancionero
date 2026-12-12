@@ -24,6 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/victoria_reinaras.html"
+numeroPapel: ""
 ---
 [D]¡Victoria! ¡Tú reina[G]rás!
  ¡[A7]Oh Cruz, tú nos sal[D]varás!

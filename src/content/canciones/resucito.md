@@ -23,6 +23,7 @@ palabrasClave:
   - "cancionero"
   - "católico"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/resucito.html"
+numeroPapel: ""
 ---
 (4º traste?)
  [E7]  RE[Am]SUCITÓ, RESUC[G]ITÓ, RESU[F]CITÓ, AL[E]ELUYA.

@@ -10,6 +10,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "Trinidad"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [E]ALEGRE LA MAÑANA QUE NOS[A] HABLA DE[E] TI
  [B7]ALEGRE LA MA[E]ÑANA 

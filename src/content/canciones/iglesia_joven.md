@@ -12,6 +12,7 @@ palabrasClave:
   - "Infantil"
   - "Iglesia"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [D]Somos como un tor[A]rente
 [B]que recién se está fo[F#]rmando 

@@ -13,6 +13,7 @@ palabrasClave:
   - "semana Santa"
   - "eucaristía"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/comiendo_mismo_pan.html"
+numeroPapel: ""
 ---
 [Dm]Comiendo del mismo pa[F]n,
      [A#]bebiendo del mi[A]smo vino[Dm],

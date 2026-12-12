@@ -9,6 +9,7 @@ palabrasClave:
   - "navidad"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hacia-belen-va-una-burra.html"
+numeroPapel: ""
 ---
 [E]Hacia Belén va una b[B7]urra, rin,rin
  [E]yo me re[B7]mendaba, yo me remendé,

@@ -9,6 +9,7 @@ descripcion: "'María, la madre buena' letra y acordes, letras de canciones de m
 palabrasClave:
   - "María"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [Am]Tantas cosas en la vida
 nos [Dm]ofrecen plenitud,

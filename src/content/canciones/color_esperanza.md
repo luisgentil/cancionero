@@ -11,6 +11,7 @@ palabrasClave:
   - "pascua"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/color_esperanza.html"
+numeroPapel: ""
 ---
 (4º traste)
  [G]Sé que hay en [D]tus ojos c[B7]on sólo[E] mirar, 

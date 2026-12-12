@@ -9,6 +9,7 @@ palabrasClave:
   - "pascua"
 
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_cantara.html"
+numeroPapel: ""
 ---
 [D]Aleluya[A], alelu[Bm]ya,
 ale[G]lu -- a[D]leluya,

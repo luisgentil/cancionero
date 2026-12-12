@@ -10,6 +10,7 @@ palabrasClave:
   - "Navidad" 
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/villancico-peces-en-el-rio.html"
+numeroPapel: ""
 ---
 [Am]Pero mira cómo beben los pece[E]s en el río, 
  [E7]pero mira cómo beben por ver[Am] a Dios nacío. 

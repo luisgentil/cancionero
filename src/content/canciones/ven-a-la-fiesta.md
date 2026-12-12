@@ -9,20 +9,6 @@ historia: "La alegría y ritmo de esta canción resulta muy llamativa, sobre tod
 fecha: 2019-10-23
 descripcion: "✨ 'Ven a la fiesta' letra y acordes, buena canción de entrada para la misa, muy alegre, adecuada para misa de niños. Con acordes para guitarra, o versión ven a la fiesta letra"
 palabrasClave:
-  - "ven a la fiesta"
-  - "ven a la fiesta letra"
-  - "ven a la fiesta gestos"
-  - "ven ala fiesta"
-  - "ven a la fiesta es el momento de rezar y de cantar"
-  - "ven a la fiesta es el momento de rezar y de cantar letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
   - "canciones de misa salesiana"
   - "primera comunión"
   - "pascua"
@@ -30,6 +16,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ven-a-la-fiesta.html"
+numeroPapel: "1"
 ---
 [D]VEN [A]A LA [Bm]FIESTA, 
  (ven tú, podrás)

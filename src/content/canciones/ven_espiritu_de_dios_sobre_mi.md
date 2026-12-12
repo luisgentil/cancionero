@@ -18,6 +18,7 @@ palabrasClave:
   - "cancionero"
   - "católico"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ven_espiritu_de_dios_sobre_mi.html"
+numeroPapel: ""
 ---
 [D]VEN, ESPÍR[Bm]ITU DE[D] DIOS, 
  SOBR[A]E MÍ,

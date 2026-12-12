@@ -10,6 +10,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/canta_aleluya_senor.html"
+numeroPapel: ""
 ---
 [A]Canta ale[E]luya al Se[A]ñor. [E]
 [A]Canta alel[E]uya al Señ[A]or. [E]

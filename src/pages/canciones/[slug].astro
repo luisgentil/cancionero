@@ -11,17 +11,20 @@ export async function getStaticPaths() {
 }
 
 const { cancion } = Astro.props;
-const letraOriginal = cancion.body.trim();
+// ChordSheetJS se "come" el espacio que sigue a un acorde ("nosotros[Em] la") y, en el modo
+// "sólo letra", las palabras se pegan. Se pasa el espacio delante del acorde ("nosotros [Em]la").
+const letraOriginal = cancion.body.trim().replace(/(?<=\S)\[([^\]]+)\]( +)(?=\S)/g, '$2[$1]');
 const datos = { letra: letraOriginal, tono: cancion.data.tono ?? '' };
 ---
 <Base titulo={cancion.data.titulo} descripcion={cancion.data.descripcion}>
     <h1>{cancion.data.titulo}</h1>
-  <p>{cancion.data.autor} {cancion.data.genero && `· ${cancion.data.genero}`}</p>
+  <p>{cancion.data.autor} {cancion.data.genero && `· ${cancion.data.genero}`} {cancion.data.numeroPapel && `· Nº cancionero: ${cancion.data.numeroPapel}`}</p> 
 
   <div class="controles">
     <button id="bajar">-1 semitono · </button>
     <span id="tono-actual">{cancion.data.tono}</span>
     <button id="subir"> · +1 semitono</button>
+    <button id="alternar-acordes" aria-controls="cancion-render">Sólo letra</button>
   </div>
 
   <div id="cancion-render"></div>
@@ -75,6 +78,25 @@ const datos = { letra: letraOriginal, tono: cancion.data.tono ?? '' };
       semitonos--;
       render();
     });
+
+// Modo "sólo letra": se recuerda entre canciones (localStorage puede estar bloqueado)
+const CLAVE_SOLO_LETRA = 'cancionero-solo-letra';
+const botonAcordes = document.getElementById('alternar-acordes');
+
+function aplicarSoloLetra(sinAcordes) {
+  document.getElementById('cancion-render').classList.toggle('sin-acordes', sinAcordes);
+  botonAcordes.textContent = sinAcordes ? 'Acordes' : 'Sólo letra';
+}
+
+let soloLetraGuardado = false;
+try { soloLetraGuardado = localStorage.getItem(CLAVE_SOLO_LETRA) === '1'; } catch {}
+aplicarSoloLetra(soloLetraGuardado);
+
+botonAcordes.addEventListener('click', () => {
+  const sinAcordes = !document.getElementById('cancion-render').classList.contains('sin-acordes');
+  aplicarSoloLetra(sinAcordes);
+  try { localStorage.setItem(CLAVE_SOLO_LETRA, sinAcordes ? '1' : '0'); } catch {}
+});
 
     render();
   </script>

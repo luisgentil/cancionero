@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 Tu P[D]alabra me da[G] vi [D]da,
 confío en Ti, Se[A7]ñor.

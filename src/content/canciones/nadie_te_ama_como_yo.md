@@ -28,6 +28,7 @@ palabrasClave:
   - "católico"
   - "jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 C[C]uánto he esperad[E]o este momento[Am],
   cu[F]ánto he esper[Dm]ado que estuvier[G]as así.

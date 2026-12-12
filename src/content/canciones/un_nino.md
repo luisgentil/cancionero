@@ -25,6 +25,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/un_nino.html"
+numeroPapel: ""
 ---
 [A]Un niño se te ac[E]ercó aquella[A] tarde [A7]
   Sus cinco[D] panes te d[E]io para ayuda[A]rte. [A7]

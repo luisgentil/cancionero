@@ -12,6 +12,7 @@ palabrasClave:
   - "comunión"
   - "tiempo ordinario"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/bendice_alma_mia.html"
+numeroPapel: ""
 ---
 [D]Bendice, al[F#m]ma mía, al [Bm]Señor.
  [Em]Bendícelo toda la[A] vida,

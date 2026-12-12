@@ -11,6 +11,7 @@ palabrasClave:
   - "María"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [C]El 13 de[Em] mayo, l[Am]a Virgen[G7] María
     [F]Bajó de [C]los ciel[G7]os a Cova[C] da Iria.

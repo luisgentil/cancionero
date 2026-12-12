@@ -11,6 +11,7 @@ palabrasClave:
   - "jeuves santo"
   - "viernes santo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 [Am]Déjame, S[C]eñor, 
 mirarte bien po[Am]r dentro,

@@ -10,6 +10,7 @@ palabrasClave:
   - "Primera Comunión"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
+numeroPapel: ""
 ---
 L[D]A MISA ES UNA[G] FIESTA MUY AL[D]EGRE, 
  L[Em]A MISA ES UNA[A7] FIESTA CON JE[D]SÚS. 
