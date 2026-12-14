@@ -1,32 +1,15 @@
 ---
 titulo: "Qué te puedo dar"
-autor: "Luis Alfredo"
+autor: "Luis Alfredo Díaz" 
 seccion:
   - "Ofertorio"
 youtube: "https://www.youtube.com/watch?v=MHQomrkm7a4"
 fecha: 2022-05-04
 descripcion: "'Qué te puedo dar' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "chords"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
-  - "tiempo ordinario"
-  - "adviento"
-  - "navidad"
-  - "cuaresma"
-  - "semana Santa"
-  - "pascua"
-  - "cancionero"
-  - "católico"
-  - "infantil"
+  - "entrega"
+  - "generosidad"
+
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: ""
 ---

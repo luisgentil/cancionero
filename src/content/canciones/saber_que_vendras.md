@@ -23,7 +23,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/saber_que_vendras.html"
-numeroPapel: ""
+numeroPapel: "20"
 ---
 [C]En este [F]mundo q[E]ue Cristo [A]nos da,
   [C]hacemos l[F]a ofrenda d[G]el pan.

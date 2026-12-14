@@ -1,6 +1,6 @@
 ---
 titulo: "Alegre la mañana"
-autor: "José Antonio Espinosa"
+autor: "Juan Antonio Espinosa"
 seccion:
   - "Entrada"
 youtube: "https://www.youtube.com/watch?v=TUta6yxkGBo"
@@ -9,6 +9,9 @@ descripcion: "'Alegre la mañana' que nos habla de Ti letra y acordes, letras de
 palabrasClave:
   - "tiempo ordinario"
   - "Trinidad"
+  - "alegría"
+  - "resurrección"
+  - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: ""
 ---

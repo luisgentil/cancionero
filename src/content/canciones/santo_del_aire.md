@@ -28,7 +28,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo_del_aire.html"
-numeroPapel: ""
+numeroPapel: "25"
 ---
 [C]Santo eres Señor [G]Dios nuestro,
 [Am]Rey del cielo y[Em] de la tierra;

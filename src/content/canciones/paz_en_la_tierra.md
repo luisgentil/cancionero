@@ -27,7 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/paz_en_la_tierra.html"
-numeroPapel: ""
+numeroPapel: "30"
 ---
 [C]PAZ E[G]N LA T[A]IERRA, [G]
 [C]PAZ EN [G]LAS ALT[A]URAS, [G]

@@ -25,6 +25,7 @@ const datos = { letra: letraOriginal, tono: cancion.data.tono ?? '' };
     <span id="tono-actual">{cancion.data.tono}</span>
     <button id="subir"> · +1 semitono</button>
     <button id="alternar-acordes" aria-controls="cancion-render">Sólo letra</button>
+    <button id="alternar-notacion" aria-controls="cancion-render" title="Cambiar la notación de los acordes"></button>
   </div>
 
   <div id="cancion-render"></div>
@@ -58,6 +59,39 @@ const datos = { letra: letraOriginal, tono: cancion.data.tono ?? '' };
       return escala[nuevoIndice] + sufijo;
     }
 
+    // Notación en solfeo (sólo al mostrar): C -> DO, Am -> lam, F#m7/C# -> fa#m7/DO#
+    // Mayores en MAYÚSCULAS y menores en minúsculas. ChordPro y la transposición siguen en notación inglesa.
+    const SOLFEO = { C: 'DO', D: 'RE', E: 'MI', F: 'FA', G: 'SOL', A: 'LA', B: 'SI' };
+    function aSolfeo(acorde) {
+      const m = acorde.match(/^([A-G])([#b]?)(.*?)(?:\/([A-G])([#b]?))?$/);
+      if (!m) return acorde;
+      const [, nota, alt, sufijo, bajo, altBajo] = m;
+      const menor = /^m(?!aj)/.test(sufijo);
+      const raiz = menor ? SOLFEO[nota].toLowerCase() : SOLFEO[nota];
+      return raiz + alt + sufijo + (bajo ? '/' + SOLFEO[bajo] + (altBajo || '') : '');
+    }
+
+    const CLAVE_NOTACION = 'cancionero-notacion';
+    let solfeo = true; // por defecto: solfeo
+    try { solfeo = localStorage.getItem(CLAVE_NOTACION) !== 'abc'; } catch {}
+    const botonNotacion = document.getElementById('alternar-notacion');
+    const convertir = texto => (solfeo ? aSolfeo(texto) : texto);
+
+    function aplicarNotacion() {
+      document.querySelectorAll('#cancion-render .chord').forEach(el => {
+        const t = el.textContent.trim();
+        if (t) el.textContent = convertir(t);
+      });
+      document.getElementById('tono-actual').textContent = convertir(transponerTono(tonoOriginal, semitonos));
+      botonNotacion.textContent = solfeo ? 'A B C' : 'Do Re Mi';
+    }
+
+    botonNotacion.addEventListener('click', () => {
+      solfeo = !solfeo;
+      try { localStorage.setItem(CLAVE_NOTACION, solfeo ? 'solfeo' : 'abc'); } catch {}
+      render();
+    });
+
     let semitonos = 0;
     const parser = new ChordProParser();
     const formatter = new HtmlDivFormatter();
@@ -67,6 +101,7 @@ const datos = { letra: letraOriginal, tono: cancion.data.tono ?? '' };
       const transportada = song.transpose(semitonos);
       document.getElementById('cancion-render').innerHTML = formatter.format(transportada);
       document.getElementById('tono-actual').textContent = transponerTono(tonoOriginal, semitonos);
+       aplicarNotacion();
     }
 
     document.getElementById('subir').addEventListener('click', () => {

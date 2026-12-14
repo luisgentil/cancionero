@@ -11,7 +11,7 @@ palabrasClave:
   - "Alabanza"
   - "Jóvenes"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/nacera.html"
-numeroPapel: ""
+numeroPapel: "49"
 ---
 [C]No he encontrado quién [G]me am[C]e,
 a ninguno he con[G]ocid[C]o

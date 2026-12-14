@@ -23,7 +23,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/oh-senor-aleluya.html"
-numeroPapel: ""
+numeroPapel: "17"
 ---
 [D]Oh Señor Aleluya,
 Aleluya, Ale[Bm]luya,

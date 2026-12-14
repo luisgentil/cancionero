@@ -1,28 +1,20 @@
 ---
 titulo: "Postrado ante la Cruz"
-autor: "Joaquín Madurga y José Antonio Olivar // versión de Kairoi"
+autor: "Joaquín Madurga, José Antonio Olivar"
 seccion:
   - "Comunión"
 fecha: 2019-07-03
-descripcion: "'Postrado ante la Cruz' letra y acordes, lyrics tabs chords"
+descripcion: "'Postrado ante la Cruz'  // versión de Kairoi"
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
   - "cuaresma"
   - "Semana Santa"
   - "Viernes Santo"
   - "Kairoi"
-  - "cancionero"
-  - "católico"
-  - "infantil"
+  - "juvenil"
+  - "cruz"
+  - "penitencia"
+
+  
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/postrado_cruz.html"
 numeroPapel: ""
 ---

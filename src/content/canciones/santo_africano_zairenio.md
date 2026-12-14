@@ -24,7 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "70"
 ---
 [E]Santo, [A]santo, H[B7]osann[E]a.  (Bis)
 

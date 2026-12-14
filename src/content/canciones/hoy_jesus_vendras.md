@@ -11,7 +11,7 @@ palabrasClave:
   - "Infantil"
   - "Primera Comunión"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hoy_jesus_vendras.html"
-numeroPapel: ""
+numeroPapel: "36"
 ---
 [G]Mi casa está[Am] prepara[G]da [Am]
  [G]Para que ven[Am]gas Jes[Bm]ús,

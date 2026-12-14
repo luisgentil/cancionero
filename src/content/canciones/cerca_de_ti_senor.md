@@ -11,7 +11,7 @@ palabrasClave:
   - "salmo"
   - "oración"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "39"
 ---
 [E]Cerca de [A]ti, Señor, [E]yo quiero es[B7]tar;
 [E]tu grande et[A]erno amor [E]quier[B7]o goza[E]r.

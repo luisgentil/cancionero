@@ -24,7 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/toma_mi_vida.html"
-numeroPapel: ""
+numeroPapel: "23"
 ---
 [C]Esto que t[G]e doy es v[F]ino y pan S[G]eñor,
 [F]esto que [C]te doy es mi tr[G]abajo;

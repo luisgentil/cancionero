@@ -10,7 +10,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/gloria-a-dios-kairoi.html"
-numeroPapel: ""
+numeroPapel: "63"
 ---
 [E]No sé como alab[B]arte, n[C#]i que decir, S[G#]eñor.
 [A]Confío en tu mi[E]rada q[F#]ue me abre el c[B7]orazón.

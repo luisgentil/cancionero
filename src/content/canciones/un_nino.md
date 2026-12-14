@@ -1,31 +1,21 @@
 ---
 titulo: "Un niño se te acercó"
-autor: "Cesareo Gabaráin"
+autor: "Cesáreo Gabaráin"
 seccion:
   - "Comunión"
 youtube: "https://youtu.be/H7XYqmYA9RQ"
 fecha: 2019-03-20
 descripcion: "'Un niño se te acercó' letra y acordes, lyrics tabs chords"
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
   - "comunión"
   - "tiempo ordinario"
-  - "cuaresma"
   - "pascua"
-  - "cancionero"
-  - "católico"
   - "infantil"
+  - "pan"
+  - "entrega"
+  - "pobreza"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/un_nino.html"
-numeroPapel: ""
+numeroPapel: "21"
 ---
 [A]Un niño se te ac[E]ercó aquella[A] tarde [A7]
   Sus cinco[D] panes te d[E]io para ayuda[A]rte. [A7]

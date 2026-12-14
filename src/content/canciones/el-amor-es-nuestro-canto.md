@@ -9,7 +9,7 @@ descripcion: "'El amor es nuestro canto' letra y acordes, letras de canciones de
 palabrasClave:
   - "entrega"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "61"
 ---
 1. [C]El amor es la palabra limpia, que hace [Dm]vivir.
 Es el [F]fruto de la tierra buena y es [C]sufrir.

@@ -29,7 +29,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "57"
 ---
 [D]Eres tan sencilla co[A]mo luz de amanecer.
 Eres[B] Tú, María, fortale[F#m]za de mi fe.

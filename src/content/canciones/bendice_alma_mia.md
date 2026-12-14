@@ -1,6 +1,6 @@
 ---
 titulo: "Bendice, alma mía, al Señor"
-autor: "canto salesiano"
+autor: ""
 seccion:
   - "Antífonas - Salmos"
   - "Comunión"
@@ -11,6 +11,8 @@ palabrasClave:
   - "salmo"
   - "comunión"
   - "tiempo ordinario"
+  - "canto salesiano"
+  
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/bendice_alma_mia.html"
 numeroPapel: ""
 ---

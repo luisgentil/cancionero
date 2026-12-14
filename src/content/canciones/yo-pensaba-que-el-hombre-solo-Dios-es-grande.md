@@ -22,7 +22,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "2"
 ---
 [C]Yo pensaba que el h[F]ombre era [C]grande por su poder, 
 [G]grande por su saber, [C]grande por su valor; 

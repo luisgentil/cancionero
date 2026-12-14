@@ -31,7 +31,7 @@ palabrasClave:
   - "infantil"
   - "primera comunión"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/pescador-de-hombres-letra-acordes.html"
-numeroPapel: ""
+numeroPapel: "43"
 ---
 [A]Tú h[E]as ve[E7]nido a la[F#m] orilla[A7] 
  no has bu[D]scado  ni a sabios ni a [E7]ricos

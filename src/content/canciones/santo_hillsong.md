@@ -1,30 +1,16 @@
 ---
 titulo: "Santo Hillsong (Hosanna)"
-autor: "Hillsong Adap:M.Hens,C.Gómez PJVR"
+autor: "Hillsong"
 seccion:
   - "Santo"
 fecha: 2024-08-18
-descripcion: "'Santo Hillsong (Hosanna)' letra y acordes, letras de canciones de misa."
+descripcion: "'Santo Hillsong (Hosanna)',  Adap:M.Hens,C.Gómez PJVR."
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "chords"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
-  - "tiempo ordinario"
-  - "adviento"
+  - "juvenil"
   - "pascua"
-  - "cancionero"
-  - "católico"
-  - "infantil"
+
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo_hillsong.html"
-numeroPapel: ""
+numeroPapel: "27"
 ---
 [D]Santo, Santo, S[Bm]anto,
 [D]Santo es el Señ[Bm]or.

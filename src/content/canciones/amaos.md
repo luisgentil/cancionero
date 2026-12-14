@@ -11,7 +11,7 @@ palabrasClave:
   - "pascua"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/amaos.html"
-numeroPapel: ""
+numeroPapel: "31"
 ---
 [C]Como el P[G]adre me am[Am]ó
   [F]Yo os [Dm]he amad[G]o

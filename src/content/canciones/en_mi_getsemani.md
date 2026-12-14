@@ -10,7 +10,7 @@ palabrasClave:
   - "cruz"
   - "obediencia"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "52"
 ---
 [C]Para que mi amor[G] no sea un senti[Am]miento,
   Tan sólo  un[F] deslumbram[Dm]iento pasa[G]jero

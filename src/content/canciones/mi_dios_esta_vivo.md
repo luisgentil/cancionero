@@ -13,7 +13,7 @@ palabrasClave:
   - "Bautismo"
   - "Agua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/mi_dios_esta_vivo.html"
-numeroPapel: ""
+numeroPapel: "11"
 ---
 [G]Mi Dios está vivo, Él[E] no está muerto.
 Mi[A] Dios est[D7]á vivo e[G]n mi corazón.

@@ -7,9 +7,9 @@ youtube: "https://youtu.be/tj6jkdiJI2Y?si=c2ZUmonvjnzDbPuD"
 fecha: 2024-08-07
 descripcion: "'Enciéndeme' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "juveil"
+  - "juvenil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/enciendeme_hakuna.html"
-numeroPapel: ""
+numeroPapel: "37"
 ---
 [D]Hoy quiero, Señor, 
 ponerlo [G]todo en tu presencia,

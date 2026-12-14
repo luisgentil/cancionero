@@ -1,30 +1,18 @@
 ---
 titulo: "No adoréis a nadie"
-autor: "Luis Alfredo Diaz Britos"
+autor: "Luis Alfredo Díaz"
 seccion:
   - "Acción de gracias"
 youtube: "https://youtu.be/qVqUdo9pymU?si=Y6rhsPn3BkBO1yU9"
 fecha: 2024-08-17
 descripcion: "'No adoréis a nadie' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "chords"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
-  - "tiempo ordinario"
-  - "pascua"
-  - "cancionero"
-  - "católico"
-  - "infantil"
+  - "adoración"
+  - "oración"
+  - "Jesús"
+  - "esperanzza"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/no_adoreis_a_nadie.html"
-numeroPapel: ""
+numeroPapel: "46"
 ---
 No a[C]doréis a nadie, a[F] nad[G]ie más que a [C]Él.
 No a[E]doréis a nadie, a[F] nadie más que a[G] Él.

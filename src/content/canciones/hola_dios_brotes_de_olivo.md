@@ -10,7 +10,7 @@ palabrasClave:
   - "infantil"
   - "Oración"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "6"
 ---
 [G]Hola [D]Dios[C], estoy aq[G]uí,
 [C]gracias t[G]e doy, por[Am] darme la [D]vida,

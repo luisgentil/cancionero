@@ -1,6 +1,6 @@
 ---
 titulo: "Alma misionera"
-autor: "P. Enrique García Vélez"
+autor: "Enrique García Vélez"
 seccion:
   - "Salida"
   - "Comunión"
@@ -13,7 +13,7 @@ palabrasClave:
   - "pascua"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/alma-misionera-letra-y-acordes.html"
-numeroPapel: ""
+numeroPapel: "38"
 ---
 [E]Señor, toma mi vida [A]nueva
    Antes de que la e[E]spera, 

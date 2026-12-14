@@ -12,7 +12,7 @@ palabrasClave:
   - "comunión"
   - "salida"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/enviame_oigo_tu_voz.html"
-numeroPapel: ""
+numeroPapel: "74"
 ---
 [C]Oigo tu voz d[G]entro de mí que lla[Am]ma,
 [F]¿a quién envío? [C]¿quién de mi parte irá[G]?

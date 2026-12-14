@@ -24,7 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vienen_con.html"
-numeroPapel: ""
+numeroPapel: "4"
 ---
 [C]Vienen con alegría, Señor
  c[G]antando vienen con ale[C]grí[C7]a, Señor,

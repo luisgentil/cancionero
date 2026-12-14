@@ -9,7 +9,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/gloria-gloria-aleluya.html"
-numeroPapel: ""
+numeroPapel: "14"
 ---
 [E]GLORIA, GLORIA, ALELUYA,
  [A]GLORIA, GLORIA, ALEL[E]UYA,

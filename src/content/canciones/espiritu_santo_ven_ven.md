@@ -15,7 +15,7 @@ palabrasClave:
   - "pentecostés"
   - "espíritu santo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/espiritu_santo_ven_ven.html"
-numeroPapel: ""
+numeroPapel: "33"
 ---
 ESPÍ[E]RITU SANTO VEN, VEN;
  ESPÍRITU SANTO V[B7]EN, VEN;

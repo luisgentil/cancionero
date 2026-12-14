@@ -27,7 +27,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vengo_aqui_mi_senor.html"
-numeroPapel: ""
+numeroPapel: "42"
 ---
 [G]Vengo aq[C]uí, [D]mi Señ[G]or,
 a olvidar las [A7]prisas de mi v[D]ida,

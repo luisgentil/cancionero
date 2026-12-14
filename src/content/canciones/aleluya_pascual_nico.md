@@ -9,7 +9,7 @@ palabrasClave:
   - "pascua"
 
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_pascual_nico.html"
-numeroPapel: ""
+numeroPapel: "64"
 ---
 [D]Aleluya[A], alelu[Bm]ya,
 ale[G]lu -- a[D]leluya,

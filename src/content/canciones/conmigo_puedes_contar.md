@@ -10,7 +10,7 @@ palabrasClave:
   - "pascua"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "8"
 ---
 [A]Somos ciudadanos de un m[E]undo,
   que nece[D]sita el vuelo de una pal[E7]oma,

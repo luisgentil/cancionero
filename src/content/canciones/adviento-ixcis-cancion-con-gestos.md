@@ -9,7 +9,7 @@ descripcion: "'Adviento' letra y acordes, del grupo Ixcís. Usado como canto de 
 palabrasClave:
   - "adviento"
   - "infantil"
-  - "gestos"
+  - "Canción con gestos"
   - "Ixcís"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/adviento-ixcis-cancion-con-gestos.html"
 numeroPapel: ""

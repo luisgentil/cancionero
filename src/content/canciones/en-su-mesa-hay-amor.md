@@ -9,7 +9,7 @@ descripcion: "'En su mesa hay amor' letra y acordes, letras de canciones de misa
 palabrasClave:
   - "pan y vino"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/en-su-mesa-hay-amor.html"
-numeroPapel: ""
+numeroPapel: "68"
 ---
 [C]EL SEÑOR NOS[Em] HA REUNID[Am]O JUNTO A [F]ÉL  [Fm]
 EL S[C]EÑOR NOS [F]HA INVITADO A E[G]STAR CON ÉL.

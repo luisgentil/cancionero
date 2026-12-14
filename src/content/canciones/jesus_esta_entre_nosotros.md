@@ -10,7 +10,7 @@ palabrasClave:
   - "Pascua"
   - "Jesús"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus_esta_entre_nosotros.html"
-numeroPapel: ""
+numeroPapel: "13"
 ---
 [G]JESÚS E[D]STÁ E[C]NTRE NO[G]SOTR[D]OS,
 EL [G]VIVE HOY[B], Y SU[C] ESPÍRITU A TODOS DA[D].

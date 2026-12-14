@@ -10,7 +10,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "pascua"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/gloria_alabo_tu_bondad.html"
-numeroPapel: ""
+numeroPapel: "15"
 ---
 [C]Todo mi ser canta [G]hoy
  por las [F]cosas que hay en [C]mí.

@@ -9,7 +9,9 @@ fecha: 2019-10-03
 descripcion: "🎄 'Adeste fideles' letra y acordes para guitarra, villancico en latín y en español. ✨"
 palabrasClave:
   - "navidad"
-  - "villancicos"
+  - "villancico"
+  - "latín"
+  
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/adeste-fideles-letra-y-acordes.html"
 numeroPapel: ""
 ---

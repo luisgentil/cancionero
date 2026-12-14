@@ -9,7 +9,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/cristo_te_necesita_para_amar.html"
-numeroPapel: ""
+numeroPapel: "44"
 ---
 [Am]Cristo te nece[F]sita para a[C]mar, para [Am]amar.
 Cristo te necesi[F]ta para am[Am]ar. (bis)

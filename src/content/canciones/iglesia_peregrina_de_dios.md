@@ -13,7 +13,7 @@ palabrasClave:
   - "Pascua"
   - "Iglesia"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/iglesia _peregrina_de_dios.html"
-numeroPapel: ""
+numeroPapel: "45"
 ---
 [D]Todos un[B]idos for[E7]mando un solo [A]cuerpo
 un c[D]uerpo que en la [F#]Pascua nac[A7]ió.

@@ -9,7 +9,7 @@ palabrasClave:
   - "tiempo ordinario"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aqui-estamos-busquemos-unidos.html"
-numeroPapel: ""
+numeroPapel: "62"
 ---
 A[C]quí estamos[F] para vivir u[C]nidos,
 buscando todos [F]los criterios a[G7]unar,

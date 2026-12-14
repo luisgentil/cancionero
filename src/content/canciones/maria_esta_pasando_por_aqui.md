@@ -10,7 +10,7 @@ palabrasClave:
   - "Canción con gestos"
   - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
-numeroPapel: ""
+numeroPapel: "58"
 ---
 [C]María está pa[G7]sando por aq[C]uí 
  M[C]aría esta pa[G7]sando por aq[C]uí 

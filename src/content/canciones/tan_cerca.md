@@ -1,30 +1,20 @@
 ---
 titulo: "Tan cerca de mí"
-autor: "Cesareo Gabarain"
+autor: "Cesáreo Gabaráin"
 seccion:
   - "Comunión"
 youtube: "https://youtu.be/bsyNkDfwkRo"
 fecha: 2019-03-20
 descripcion: "'Tan cerca de mí' letra y acordes, lyrics tabs chords"
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
   - "comunión"
   - "tiempo ordinario"
   - "pascua"
-  - "cancionero"
-  - "católico"
+  - "Jesús"
+  - "oración"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/tan_cerca.html"
-numeroPapel: ""
+numeroPapel: "32"
 ---
 [C]  TAN[G] CERCA D[C]E M[C7]Í,
   [F]TAN C[C]ERCA DE [G7]MÍ,

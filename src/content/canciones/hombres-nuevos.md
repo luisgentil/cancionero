@@ -10,7 +10,7 @@ palabrasClave:
   - "adviento"
   - "cuaresma"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hombres-nuevos.html"
-numeroPapel: ""
+numeroPapel: "71"
 ---
 D[A]ANOS [E7]UN CORA[A]ZON,
 G[F]RANDE [G]PARA A[C]MAR. [E]

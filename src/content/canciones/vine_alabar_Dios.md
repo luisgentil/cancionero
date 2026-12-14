@@ -24,7 +24,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vine_alabar_Dios.html"
-numeroPapel: ""
+numeroPapel: "12"
 ---
 [C]Vine a al[G7]abar a D[Am]ios, 
 [F]Vine a alaba[Dm]r a D[G7]ios, 

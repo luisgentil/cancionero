@@ -20,7 +20,7 @@ palabrasClave:
   - "católico"
   - "infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/te_seguire.html"
-numeroPapel: ""
+numeroPapel: "51"
 ---
 {comment: Intro: C Csus4}
  [C]Eres la [Em]vida para[Am] mí,
