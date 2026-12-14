@@ -1,6 +1,6 @@
 ---
 titulo: "Bendice, alma mía, al Señor"
-autor: ""
+autor: "?"
 seccion:
   - "Antífonas - Salmos"
   - "Comunión"

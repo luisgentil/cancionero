@@ -1,6 +1,6 @@
 ---
 titulo: "Mi Dios está vivo"
-autor: "Alonso-Pagan"
+autor: "Alonso Pagan"
 seccion:
   - "Perdón"
   - "Procesión"

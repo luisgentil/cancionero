@@ -1,6 +1,6 @@
 ---
 titulo: "Hoy Jesús vendrás a mí"
-autor: "Toño Casado & Juan Peris"
+autor: "Toño Casado, Juan Peris"
 seccion:
   - "Comunión"
 youtube: "https://youtu.be/aE6_kwjqk-k"
