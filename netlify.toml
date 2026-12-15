@@ -1,0 +1,7 @@
+# El sitio se construye con base "/cancionero" (para Neocities). En Netlify se sirve
+# desde la raíz, así que reescribimos /cancionero/* a la raíz para que CSS, JS y
+# enlaces internos funcionen sin cambiar la configuración de Astro.
+[[redirects]]
+  from = "/cancionero/*"
+  to = "/:splat"
+  status = 200
