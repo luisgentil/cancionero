@@ -15,6 +15,23 @@ const BASE = '/cancionero';
 const PAGINAS = {
   'cantos-de-misa': '/secciones/',
   'cantos-misa-alfabetico': '/canciones/',
+  'cantos-de-misa': '/secciones/',
+  'letras': '/buscar/',
+  'kairoi': '/temas/kairoi/',
+  'cantos_taize': '/temas/taize/',
+  'cantos-de-navidad': '/temas/navidad/',
+  'misa-del-domingo': '/secciones/',
+  'curso_de_guitarra': '/temas/',
+  'cantoral-misa-2024-2025': '/temas/',
+  'cantos_cuaresma': '/temas/cuaresma/',
+  'cantos_pascua': '/temas/pascua/',
+  'cantos_primera_comunion': '/temas/primera-comunion/',
+  'cantos_semana_santa': '/temas/semana-santa/',
+  'cantos-de-adviento': '/temas/adviento/',
+  'celebracion': '/temas/',
+  'esta_web': '/about/',
+  'letras-cantos-misa-domingo': '/buscar/',
+  'letras-primera-comunion': '/buscar/',
   // añade aquí el resto de páginas de /resources/pages/
 };
 
