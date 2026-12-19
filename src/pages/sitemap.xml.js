@@ -10,7 +10,7 @@ export async function GET(context) {
   const urls = new Map(); // ruta -> lastmod (YYYY-MM-DD) | undefined
   const añadir = (p, fecha) => { if (!urls.has(p)) urls.set(p, fecha ? fecha.toISOString().slice(0, 10) : undefined); };
 
-  for (const p of ['/', '/canciones/', '/autores/', '/temas/', '/secciones/', '/buscar/', '/blog/', '/about/', '/tags/']) añadir(p);
+  for (const p of ['/', '/canciones/', '/autores/', '/temas/', '/secciones/', '/buscar/', '/blog/', '/about/', '/tags/', '/celebracion/']) añadir(p);
 
   for (const c of canciones) {
     añadir(`/canciones/${c.id}/`, c.data.fecha);

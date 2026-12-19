@@ -1,0 +1,177 @@
+---
+import { ruta } from '../../utils/ruta';
+import Base from '../../layouts/Base.astro';
+---
+<Base titulo="Cantos de la celebración">
+  <h1>Cantos de la celebración</h1>
+
+  <p id="vacio" hidden>
+    No hay cantos seleccionados. <a href={ruta('/celebracion/')}>Elegir cantos</a>
+  </p>
+  <p id="faltan" hidden></p>
+
+  <div id="panel" hidden>
+    <div class="controles">
+      <button id="alternar-acordes" type="button">Sólo letra</button>
+      <button id="alternar-notacion" type="button"></button>
+    </div>
+
+    <nav id="indice" class="indice" aria-label="Cantos seleccionados"></nav>
+
+    <div class="barra">
+      <button id="anterior" type="button">‹ Anterior</button>
+      <span id="contador" aria-live="polite"></span>
+      <button id="siguiente" type="button">Siguiente ›</button>
+    </div>
+
+    <div id="carrusel" class="carrusel" tabindex="0" aria-label="Cantos"></div>
+
+    <p><a href={ruta('/celebracion/')}>Cambiar la selección</a></p>
+  </div>
+
+  <script>
+    import { convertirTono, dibujar, leerPref, guardarPref } from '../../scripts/cancion.js';
+
+    const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+    const CLAVE_SOLO_LETRA = 'cancionero-solo-letra';
+    const CLAVE_NOTACION = 'cancionero-notacion';
+
+    // Identificadores: ?c=a&c=b&c=c (formulario) o ?c=a,b,c (enlace escrito a mano)
+    const ids = [...new Set(
+      new URLSearchParams(location.search).getAll('c').flatMap(v => v.split(',')).map(v => v.trim()).filter(Boolean)
+    )];
+
+    const $ = id => document.getElementById(id);
+    const panel = $('panel'), carrusel = $('carrusel');
+    let solfeo = leerPref(CLAVE_NOTACION) === 'solfeo';
+    let soloLetra = leerPref(CLAVE_SOLO_LETRA) === '1';
+    const diapositivas = [];
+
+    function pintar(d) {
+      dibujar(d.render, d.cancion.letra, d.semitonos, solfeo);
+      d.tonoEl.textContent = convertirTono(d.cancion.tono, d.semitonos, solfeo);
+    }
+    function aplicarPrefs() {
+      carrusel.classList.toggle('sin-acordes', soloLetra);
+      $('alternar-acordes').textContent = soloLetra ? 'Acordes' : 'Sólo letra';
+      $('alternar-notacion').textContent = solfeo ? 'A B C' : 'Do Re Mi';
+      diapositivas.forEach(pintar);
+    }
+
+    function indiceActual() {
+      return Math.round(carrusel.scrollLeft / carrusel.clientWidth) || 0;
+    }
+    function ir(i) {
+      const n = Math.max(0, Math.min(diapositivas.length - 1, i));
+      carrusel.scrollTo({ left: n * carrusel.clientWidth, behavior: 'smooth' });
+    }
+    function actualizarContador() {
+      const i = indiceActual();
+      $('contador').textContent = `${i + 1} / ${diapositivas.length}`;
+      $('anterior').disabled = i === 0;
+      $('siguiente').disabled = i >= diapositivas.length - 1;
+      document.querySelectorAll('#indice button').forEach((b, k) => b.setAttribute('aria-current', String(k === i)));
+    }
+
+    async function iniciar() {
+      if (!ids.length) { $('vacio').hidden = false; return; }
+
+      let todas;
+      try {
+        todas = await (await fetch(`${BASE}/canciones.json`)).json();
+      } catch {
+        $('faltan').hidden = false;
+        $('faltan').textContent = 'No se han podido cargar las canciones. Inténtalo de nuevo.';
+        return;
+      }
+      const porId = new Map(todas.map(c => [c.id, c]));
+      const encontradas = ids.map(id => porId.get(id)).filter(Boolean);
+      const faltan = ids.filter(id => !porId.has(id));
+      if (faltan.length) {
+        $('faltan').hidden = false;
+        $('faltan').textContent = `No se han encontrado: ${faltan.join(', ')}.`;
+      }
+      if (!encontradas.length) { $('vacio').hidden = false; return; }
+
+      encontradas.forEach((cancion, i) => {
+        const art = document.createElement('article');
+        art.className = 'diapositiva';
+        art.innerHTML = `
+          <h2><a href="${BASE}/canciones/${encodeURIComponent(cancion.id)}/"></a></h2>
+          <p class="autor"></p>
+          <div class="controles">
+            <button type="button" class="bajar">-1 semitono</button>
+            <span class="tono"></span>
+            <button type="button" class="subir">+1 semitono</button>
+          </div>
+          <div class="cancion-render"></div>`;
+        art.querySelector('h2 a').textContent = cancion.titulo;
+        art.querySelector('.autor').textContent = cancion.autor;
+        const d = { cancion, semitonos: 0, render: art.querySelector('.cancion-render'), tonoEl: art.querySelector('.tono') };
+        art.querySelector('.bajar').addEventListener('click', () => { d.semitonos--; pintar(d); });
+        art.querySelector('.subir').addEventListener('click', () => { d.semitonos++; pintar(d); });
+        carrusel.append(art);
+        diapositivas.push(d);
+
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.textContent = cancion.titulo;
+        chip.addEventListener('click', () => ir(i));
+        $('indice').append(chip);
+      });
+
+      $('alternar-acordes').addEventListener('click', () => {
+        soloLetra = !soloLetra; guardarPref(CLAVE_SOLO_LETRA, soloLetra ? '1' : '0'); aplicarPrefs();
+      });
+      $('alternar-notacion').addEventListener('click', () => {
+        solfeo = !solfeo; guardarPref(CLAVE_NOTACION, solfeo ? 'solfeo' : 'abc'); aplicarPrefs();
+      });
+      $('anterior').addEventListener('click', () => ir(indiceActual() - 1));
+      $('siguiente').addEventListener('click', () => ir(indiceActual() + 1));
+      carrusel.addEventListener('scroll', actualizarContador, { passive: true });
+      window.addEventListener('resize', () => ir(indiceActual()));
+
+      panel.hidden = false;
+      aplicarPrefs();
+      actualizarContador();
+    }
+    iniciar();
+  </script>
+</Base>
+
+<style is:global>
+  main:has(.carrusel) { max-width: 1200px; }
+
+  .indice { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+  .indice button {
+    padding: 0.3rem 0.7rem; font-size: 0.9rem; cursor: pointer;
+    border: 1px solid var(--gris-divisor); background: #fff; color: var(--azul-enlace); border-radius: 1rem;
+  }
+  .indice button[aria-current="true"] { background: var(--azul-acorde); border-color: var(--azul-acorde); color: #fff; }
+
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0.5rem 0 1rem; }
+  .barra button {
+    padding: 0.6rem 1rem; font-size: 1rem; cursor: pointer;
+    border: 1px solid var(--azul-acorde); background: #fff; color: var(--azul-acorde); border-radius: 0.4em;
+  }
+  .barra button:disabled { opacity: 0.4; cursor: default; }
+  #contador { font-weight: bold; }
+
+  .carrusel {
+    display: flex; align-items: flex-start;
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
+  }
+  .diapositiva { flex: 0 0 100%; min-width: 0; box-sizing: border-box; scroll-snap-align: start; padding: 0 0.25rem; }
+  .diapositiva h2 { margin: 0.2rem 0; font-size: 1.6rem; }
+  .diapositiva .autor { margin: 0; color: var(--gris-texto); }
+  .diapositiva .tono { font-weight: bold; font-size: 1.2rem; min-width: 3ch; text-align: center; }
+
+  .cancion-render { overflow-x: auto; font-size: 1.1rem; }
+  @media screen and (max-width: 480px) { .cancion-render { font-size: 0.95rem; } }
+  @media screen and (min-width: 900px) { .cancion-render { font-size: 1.2rem; } }
+  @media screen and (min-width: 1100px) {
+    .cancion-render { column-count: 2; column-gap: 3rem; }
+    .cancion-render .row { break-inside: avoid; }
+  }
+  .carrusel.sin-acordes .chord, .carrusel.sin-acordes .comment { display: none; }
+</style>

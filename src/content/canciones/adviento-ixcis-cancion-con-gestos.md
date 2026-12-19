@@ -7,7 +7,7 @@ youtube: "https://youtu.be/D-N7cY4Cq7Q"
 fecha: 2019-11-18
 descripcion: "'Adviento' letra y acordes, del grupo Ixcís. Usado como canto de entrada en Adviento, con gestos, ideal para niños y catequesis."
 palabrasClave:
-  - "adviento"
+  - "Adviento"
   - "infantil"
   - "Canción con gestos"
   - "Ixcís"

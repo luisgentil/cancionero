@@ -9,11 +9,12 @@ historia: "Este canto pertenece al grupo 'Kairoi', un grupo de música cristiana
 fecha: 2019-10-18
 descripcion: "El agua del Señor' sanó mi enfermedad letra y acordes para guitarra. Canción del grupo Kairoi, disco Jesús es el Señor (1979), muy usada como canto de misa."
 palabrasClave:
-  - "procesión"
-  - "pascua"
-  - "perdón"
-  - "bautismo"
-  - "infantil"
+  - "Procesión"
+  - "Primera Comunión"
+  - "Pascua"
+  - "Perdón"
+  - "Bautismo"
+  - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/el_agua_del_senor.html"
 numeroPapel: ""
 ---

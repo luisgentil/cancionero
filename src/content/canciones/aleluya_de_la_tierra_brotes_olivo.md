@@ -6,9 +6,9 @@ seccion:
 fecha: 2022-10-22
 descripcion: "'Aleluya de la Tierra' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "pascua"
-  - "brotes de olivo"
-  - "dos voces"
+  - "Pascua"
+  - "Brotes de Olivo"
+  - "Dos voces"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/aleluya_de_la_tierra_brotes_olivo.html"
 numeroPapel: ""
 ---

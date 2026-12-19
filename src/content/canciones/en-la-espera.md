@@ -7,7 +7,8 @@ youtube: "https://youtu.be/4M7NvWLLA7Y"
 fecha: 2019-05-14
 descripcion: "'En la espera' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "pan y vino"
+  - "Pan y Vino"
+  - "Esperanza"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/en-la-espera.html"
 numeroPapel: ""
 ---

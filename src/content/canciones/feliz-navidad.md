@@ -7,8 +7,8 @@ youtube: "https://www.youtube.com/watch?v=FFyfhJzxlDA"
 fecha: 2019-12-14
 descripcion: "'Feliz Navidad' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "navidad"
-  - "infantil"
+  - "Navidad"
+  - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/feliz-navidad.html"
 numeroPapel: ""
 ---

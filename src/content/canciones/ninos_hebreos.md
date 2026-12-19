@@ -7,12 +7,11 @@ youtube: "https://youtu.be/RnlCHrTqVB0"
 fecha: 2019-04-12
 descripcion: "'Los niños hebreos' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "domingo de ramos"
-  - "procesión"
-  - "comunión"
-  - "cuaresma"
-  - "semana Santa"
-  - "infantil"
+  - "Domingo de Ramos"
+  - "Procesión"
+  - "Cuaresma"
+  - "Semana Santa"
+  - "Infantil"
 
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ninos_hebreos.html"
 numeroPapel: ""

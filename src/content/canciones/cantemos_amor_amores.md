@@ -8,12 +8,12 @@ youtube: "https://youtu.be/GeOjRbcYBLw"
 fecha: 2019-04-16
 descripcion: "'Cantemos al amor de los amores' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "comunión"
-  - "tiempo ordinario"
-  - "semana Santa"
-  - "jueves santo"
-  - "pascua"
-  - "eucaristía"
+  - "Procesión"
+  - "Adoración"
+  - "Semana Santa"
+  - "Jueves Santo"
+  - "Pascua"
+  - "Eucaristía"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/cantemos_amor_amores.html"
 numeroPapel: ""
 ---

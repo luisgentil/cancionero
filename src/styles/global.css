@@ -379,11 +379,10 @@ ul li a {
   #cancion-render .row {
     break-inside: avoid;
   }
+}
 
   /* ===== Modo "sólo letra": oculta los acordes ===== */
 #cancion-render.sin-acordes .chord,
 #cancion-render.sin-acordes .comment {
   display: none;
-}
-
 }

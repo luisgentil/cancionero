@@ -1,0 +1,103 @@
+---
+import { ruta } from '../../utils/ruta';
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { slugify } from '../../utils/slugify';
+
+// Mismo orden litúrgico que la página de secciones
+const ORDEN = [
+  'Entrada', 'Perdón', 'Gloria', 'Antífonas - Salmos', 'Aleluya', 'Ofertorio',
+  'Santo', 'Padrenuestro', 'Paz', 'Comunión', 'Acción de gracias', 'María',
+  'Salida', 'Procesión', 'Oración', 'Villancicos', 'Festividades',
+];
+
+const canciones = await getCollection('canciones');
+const porTitulo = (a, b) => (a.data.titulo ?? a.id).localeCompare(b.data.titulo ?? b.id, 'es');
+const presentes = [...new Set(canciones.flatMap(c => c.data.seccion ?? []))];
+const secciones = [
+  ...ORDEN.filter(s => presentes.includes(s)),
+  ...presentes.filter(s => !ORDEN.includes(s)).sort(),
+];
+const grupos = secciones.map(nombre => ({
+  nombre,
+  id: slugify(nombre),
+  canciones: canciones.filter(c => (c.data.seccion ?? []).includes(nombre)).sort(porTitulo),
+}));
+---
+<Base titulo="Preparar una celebración" descripcion="Elige un canto de cada sección y muéstralos juntos, con sus acordes.">
+  <h1>Preparar una celebración</h1>
+  <p>
+    Elige un canto en cada sección (o deja la sección vacía) y pulsa <strong>Mostrar</strong>.
+    Verás los cantos elegidos, uno tras otro, con sus acordes. La dirección de esa página
+    se puede copiar y enviar para compartir la selección.
+  </p>
+
+  <form id="form-celebracion" method="get" action={ruta('/celebracion/ver/')}>
+    {grupos.map(g => (
+      <div class="campo">
+        <label for={`s-${g.id}`}>{g.nombre}</label>
+        <select id={`s-${g.id}`} name="c">
+          <option value="">— ninguno —</option>
+          {g.canciones.map(c => (
+            <option value={c.id}>{c.data.titulo ?? c.id}{c.data.autor ? ` — ${c.data.autor}` : ''}</option>
+          ))}
+        </select>
+      </div>
+    ))}
+
+    <p id="aviso" role="alert" hidden>Elige al menos un canto.</p>
+
+    <div class="controles">
+      <button type="submit">Mostrar</button>
+      <button type="button" id="limpiar">Limpiar</button>
+    </div>
+  </form>
+
+  <script>
+    const CLAVE = 'cancionero-celebracion';
+    const form = document.getElementById('form-celebracion') as HTMLFormElement;
+    const selects = [...form.querySelectorAll('select')] as HTMLSelectElement[];
+    const aviso = document.getElementById('aviso');
+
+    // Recupera la última selección (localStorage puede estar bloqueado)
+    try {
+      const guardado = JSON.parse(localStorage.getItem(CLAVE) ?? '{}');
+      selects.forEach(s => {
+        if (guardado[s.id] && [...s.options].some(o => o.value === guardado[s.id])) s.value = guardado[s.id];
+      });
+    } catch {}
+
+    const guardar = () => {
+      const datos = Object.fromEntries(selects.filter(s => s.value).map(s => [s.id, s.value]));
+      try { localStorage.setItem(CLAVE, JSON.stringify(datos)); } catch {}
+    };
+    selects.forEach(s => s.addEventListener('change', () => { guardar(); aviso.hidden = true; }));
+
+    document.getElementById('limpiar').addEventListener('click', () => {
+      selects.forEach(s => (s.value = ''));
+      guardar();
+    });
+
+    // Dirección limpia: ?c=id1,id2,id3 (sin las secciones vacías), en orden litúrgico
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const ids = [...new Set(selects.map(s => s.value).filter(Boolean))];
+      if (!ids.length) { aviso.hidden = false; return; }
+      location.href = `${form.getAttribute('action')}?c=${ids.map(encodeURIComponent).join(',')}`;
+    });
+  </script>
+</Base>
+
+<style>
+  .campo { display: grid; gap: 0.25rem; margin: 0.9rem 0; }
+  .campo label { font-weight: bold; }
+  .campo select {
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    font-size: 1rem;
+    border: 1px solid var(--azul-acorde);
+    border-radius: 0.4em;
+    background: #fff;
+  }
+  #aviso { color: #b00020; font-weight: bold; text-align: center; }
+</style>

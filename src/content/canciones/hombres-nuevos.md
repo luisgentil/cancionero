@@ -7,8 +7,8 @@ youtube: "https://youtu.be/E9UGcDefG_M?si=bAvhWbH5TpRD0z4z"
 fecha: 2025-10-23
 descripcion: "'Hombres nuevos' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "adviento"
-  - "cuaresma"
+  - "Cuaresma"
+  - "Conversión"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hombres-nuevos.html"
 numeroPapel: "71"
 ---

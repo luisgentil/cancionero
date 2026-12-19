@@ -6,8 +6,9 @@ seccion:
 fecha: 2024-12-14
 descripcion: "'Bienaventuranzas' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "tiempo ordinario"
-  - "pascua"
+  - "Tiempo Ordinario"
+  - "Pascua"
+  - "Adviento"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: "72"
 ---

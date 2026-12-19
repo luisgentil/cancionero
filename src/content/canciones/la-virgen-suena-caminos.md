@@ -13,6 +13,7 @@ palabrasClave:
   - "Adviento"
   - "Navidad"
   - "Infantil"
+  - "Esperanza"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/la-virgen-suena-caminos.html"
 numeroPapel: ""
 ---

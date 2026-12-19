@@ -9,8 +9,8 @@ historia: "Siguiendo este enlace puedes ver una partitura de 'Vamos a preparar e
 fecha: 2019-11-02
 descripcion: "'Vamos a preparar el camino del Señor' letra y acordes, letras de canciones de misa, especial Adviento."
 palabrasClave:
-  - "adviento"
-  - "camino"
+  - "Adviento"
+  - "Camino"
   - "Iglesia"
   - "Libertad"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/vamos-a-preparar-el-camino-del-senor-letra-y-acordes.html"

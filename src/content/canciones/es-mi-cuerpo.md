@@ -6,9 +6,10 @@ seccion:
 fecha: 2019-05-14
 descripcion: "'El Señor Dios nos amó' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "pan y vino"
-  - "católico"
-  - "eucaristía"
+  - "Pan y Vino"
+  - "Adviento"
+  - "Eucaristía"
+  - "Infantil"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/es-mi-cuerpo.html"
 numeroPapel: "22"
 ---

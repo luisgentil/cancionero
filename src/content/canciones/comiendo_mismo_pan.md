@@ -7,11 +7,12 @@ youtube: "https://youtu.be/FiGLVSKnyAM"
 fecha: 2019-04-16
 descripcion: "'Comiendo del mismo pan' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "comunión"
-  - "procesión"
-  - "tiempo ordinario"
-  - "semana Santa"
-  - "eucaristía"
+  - "Infantil"
+  - "Procesión"
+  - "Pan y Vino"
+  - "Semana Santa"
+  - "Eucaristía"
+  - "Jueves Santo"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/comiendo_mismo_pan.html"
 numeroPapel: ""
 ---

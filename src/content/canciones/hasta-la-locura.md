@@ -7,10 +7,11 @@ youtube: "https://youtu.be/8Tm744_jKZw?si=bB9muHUOgjl7hx31"
 fecha: 2025-11-25
 descripcion: "'Hasta la locura' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "cuaresma"
-  - "semana Santa"
-  - "pascua"
+  - "Cuaresma"
+  - "Semana Santa"
+  - "Pascua"
   - "Entrega"
+  - "Vocacional"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hasta-la-locura.html"
 numeroPapel: ""
 ---

@@ -7,10 +7,11 @@ youtube: "https://youtu.be/LTx4yrB0dBM"
 fecha: 2019-04-16
 descripcion: "'Donde hay caridad y amor' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "comunión"
-  - "semana Santa"
-  - "jueves santo"
-  - "eucasritía"
+  - "Comunión"
+  - "Semana Santa"
+  - "Jueves Santo"
+  - "Eucasritía"
+  - "Entrega"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/donde_caridad_amor.html"
 numeroPapel: ""
 ---

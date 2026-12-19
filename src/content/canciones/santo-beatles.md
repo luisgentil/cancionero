@@ -6,23 +6,9 @@ seccion:
 fecha: 2019-10-28
 descripcion: "'Santo (Beatles)' letra y acordes, letras de canciones de misa."
 palabrasClave:
-  - "letra"
-  - "acordes"
-  - "lyrics"
-  - "tabs"
-  - "chords"
-  - "música"
-  - "guitarra"
-  - "canciones de misa"
-  - "música religiosa"
-  - "música católica"
-  - "liturgia"
-  - "tiempo ordinario"
-  - "adviento"
-  - "cuaresma"
-  - "cancionero"
-  - "católico"
-  - "infantil"
+  - "Tiempo Ordinario"
+  - "Adviento"
+  
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/santo-beatles.html"
 numeroPapel: "24"
 ---

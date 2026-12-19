@@ -12,6 +12,8 @@ palabrasClave:
   - "Adviento"
   - "Infantil"
   - "Dos voces"
+  - "Libertad"
+  - "Conversión"
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hoy-comienza-una-nueva-era.html"
 numeroPapel: ""
 ---
