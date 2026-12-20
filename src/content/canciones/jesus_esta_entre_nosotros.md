@@ -13,14 +13,14 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus
 numeroPapel: "13"
 ---
 [G]JESÚS E[D]STÁ E[C]NTRE NO[G]SOTR[D]OS,
-EL [G]VIVE HOY[B], Y SU[C] ESPÍRITU A TODOS DA[D].
+EL [G]VIVE HOY[Bm], Y SU[C] ESPÍRITU A TODOS DA[D].
 [G]JESÚS RAZ[D]ÓN D[C]E NUESTRA [G]VIDA[D],
-[G]ES EL SEÑ[B]OR,
+[G]ES EL SEÑ[Bm]OR,
 NOS RE[C]ÚNE EN PUEBLO DE AMOR. [D]
 
-Cambia[E] nuestras vidas[C] con tu fu[G]erza[D].
-Guá[E]rdanos por siem[C]pre en tu pre[G]senc[D]ia.
-[E]Tú eres verd[B]ad, t[C]ú eres la [G]paz. [D]
+Cambia[Em] nuestras vidas[C] con tu fu[G]erza[D].
+Guá[Em]rdanos por siem[C]pre en tu pre[G]senc[D]ia.
+[Em]Tú eres verd[Bm]ad, t[C]ú eres la [G]paz. [D]
 
 JESÚS ESTÁ...
 

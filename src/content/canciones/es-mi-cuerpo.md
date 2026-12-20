@@ -17,7 +17,7 @@ numeroPapel: "22"
  [F]como nadie [C]amó jamás.
 
  Él nos guía como estrellas
- cuando no[D] existe l[G]a lu[G7]z.
+ cuando no[Dm] existe l[G]a lu[G7]z.
  [C]Él nos da todo su a[C7]mor 
  mientras la f[F]racción de[C]l pan,
  es el pan de la amis[G]tad, 
@@ -25,7 +25,7 @@ numeroPapel: "22"
 
  [C]ES MI CUERPO, 
  [F]TOMAD Y CO[C]MED,
- ESTA ES MI SANG[D]RE, 
+ ESTA ES MI SANG[Dm]RE, 
           SOL+7
  TOMAD Y BEBED,
  PUES YO[C] SOY LA V[C7]IDA, 
@@ -38,7 +38,7 @@ numeroPapel: "22"
  como n[F]adie amó ja[C]más.
 
  Sus paisanos le creían
- hijo[D] de un tr[G]abaj[G7]ador.
+ hijo[Dm] de un tr[G]abaj[G7]ador.
  [C]Como todos, él tamb[C7]ién, 
  gan[F]ó el pan c[C]on su sudor
  y con[G]oce la fatiga y el [F]dol[C]or.
@@ -47,7 +47,7 @@ numeroPapel: "22"
  [F]como nadie [C]amó jamás.
 
  Él reúne a los hombres
- y les da [D]a vivir su [G]amor[G7].
+ y les da [Dm]a vivir su [G]amor[G7].
  [C]Los cristianos todo[C7]s ya 
  miembros de[F] su cuerpo[C] son,
 nadie puede sepa[G]rarles 
@@ -57,7 +57,7 @@ de s[F]u A[C]mor.
 [F]como nadie [C]amó jamás.
 
 Su a-mor era tan grande
-que mu[D]rió en un[G]a cr[G7]uz.
+que mu[Dm]rió en un[G]a cr[G7]uz.
 [C]Su amor era tan fue[C7]rte 
 [F]que la mue[C]rte triunfó,
  y dejó la tumba[G] libre y ven[F]ced[C]or.

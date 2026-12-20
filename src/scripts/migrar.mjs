@@ -52,8 +52,14 @@ function traducirAcorde(token) {
   if (!m) return token;
   const nota = NOTE_MAP[m[1].toLowerCase()];
   const alt = m[2] || '';
-  const menor = m[3] ? 'm' : '';
   const ext = m[4] || '';
+  // Convención del cancionero antiguo:
+  //   - nota en minúsculas SIN extensión = acorde MENOR ("mi" = Em, "la" = Am, "re" = Dm);
+  //   - nota en MAYÚSCULAS = mayor ("DO" = C, "SOL7" = G7);
+  //   - minúscula + 7 ("la7", "si7") = dominante, es decir, mayor con séptima (A7, B7);
+  //   - tras una "m" explícita ("lam", "mim7") es menor.
+  const enMinusculas = m[1] === m[1].toLowerCase();
+  const menor = (m[3] || (enMinusculas && ext === '')) ? 'm' : '';
   return `${nota}${alt}${menor}${ext}`;
 }
 

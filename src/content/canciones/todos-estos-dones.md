@@ -26,19 +26,19 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: "69"
 ---
-[A]El aire que resp[E]iro,
+[A]El aire que resp[Em]iro,
 e[G]l pan que me ali[D]menta,
-la[A] risa de los[B] niños,
+la[A] risa de los[Bm] niños,
 el respland[G]or del [A]sol.
-El canto de las [E]aves,
+El canto de las [Em]aves,
 los [G]besos de una [D]madre,
-la [A]brisa del [C#]otoño,
+la [A]brisa del [C#m]otoño,
 el g[B]ozo de[G] soñ[E]ar.
 
 T[A]ODOS [A]EST[G]OS DONES
-[A]NOS LOS [A]ENVIA[G] EL [F#]SEÑOR
-DESDE EL[C#] CIE[F#]LO
-D[D]ESDE EL [C#]CIELO
+[A]NOS LOS [A]ENVIA[G] EL [F#m]SEÑOR
+DESDE EL[C#m] CIE[F#m]LO
+D[D]ESDE EL [C#m]CIELO
 LLEN[A]OS DE [G]AMOR[E]. [A]
 
 2. Mil gracias buen maestro

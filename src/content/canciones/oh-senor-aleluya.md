@@ -27,14 +27,14 @@ numeroPapel: "17"
 ---
 [D]Oh Señor Aleluya,
 Aleluya, Ale[Bm]luya,
-Abriremos las m[E]anos,
+Abriremos las m[Em]anos,
 cogeremos las t[A]uyas.
 
 
 
 [D]Oh Señor Aleluya,
 Aleluya, Ale[Bm]luya,
-Abriremos las m[E]anos,
+Abriremos las m[Em]anos,
 cogeremos las t[A]uyas.
 
 

@@ -19,7 +19,7 @@ Intro [D] _  [E7] _ [A]
 
  [A]En el Portal de Belén
  hay[D] estrellas,[A] Sol y Luna,
- la V[F#]irgen y [Bm]San José,
+ la V[F#m]irgen y [Bm]San José,
  y [E]el Niño que está en la[A] cuna.
 
  En el Portal de Belén

@@ -13,7 +13,7 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/canta_aleluya_senor.html"
 numeroPapel: "18"
 ---
-[A]Canta ale[E]luya al Se[A]ñor. [E]
-[A]Canta alel[E]uya al Señ[A]or. [E]
+[Am]Canta ale[Em]luya al Se[Am]ñor. [Em]
+[Am]Canta alel[Em]uya al Señ[Am]or. [Em]
 [F]Canta alelu[G]ya, [F]canta ale[C]luya.
-[A]Canta ale[E]luya al[A] Señor. [E]
+[Am]Canta ale[Em]luya al[Am] Señor. [Em]

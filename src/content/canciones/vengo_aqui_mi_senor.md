@@ -31,17 +31,17 @@ numeroPapel: "42"
 ---
 [G]Vengo aq[C]uí, [D]mi Señ[G]or,
 a olvidar las [A7]prisas de mi v[D]ida,
-a[C]hora s[D]ólo importas [E]tú: [C]
-dale tu p[A]az a mi [D]alma.
+a[C]hora s[D]ólo importas [Em]tú: [C]
+dale tu p[Am]az a mi [D]alma.
 
 V[G]engo aq[C]uí, [D]mi Seño[G]r,
 a encontrarme con tu [A7]paz que me se[D]rena,
-a[C]hora s[D]ólo importas [E]tú: [C]
-dale tu [A]paz a mi [D]alma.
+a[C]hora s[D]ólo importas [Em]tú: [C]
+dale tu [Am]paz a mi [D]alma.
 
 [G]Vengo aq[C]uí, [D]mi Señ[G]or,
 a que en mí lo trans[A7]formes todo en n[D]uevo,
-a[C]hora s[D]ólo importas t[E]ú: [C]
-dale tu [A]paz a mi [D]alma.
+a[C]hora s[D]ólo importas t[Em]ú: [C]
+dale tu [Am]paz a mi [D]alma.
 
 Vengo aquí, mi Señor.

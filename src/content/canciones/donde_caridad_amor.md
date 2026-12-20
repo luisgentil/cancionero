@@ -15,33 +15,33 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/donde_caridad_amor.html"
 numeroPapel: ""
 ---
-DON[A]DE HAY [G]CARIDAD [A]Y AMOR,
+DON[Am]DE HAY [G]CARIDAD [Am]Y AMOR,
  [G]ALLI ESTA EL S[C]EÑOR.
- [D]ALLI [G]ESTA EL [A]SEÑOR.
+ [Dm]ALLI [G]ESTA EL [Am]SEÑOR.
 
- 1.Un[E]a sala y [A]una mesa,
+ 1.Un[E]a sala y [Am]una mesa,
  una[G] copa, vino [C]y pan,
- los h[D]ermanos compa[A]rtiendo
+ los h[Dm]ermanos compa[Am]rtiendo
  en[E] amor y en unidad.
- [A]Nos reúne[E] la pres[A]encia
+ [Am]Nos reúne[E] la pres[Am]encia
  y el r[G]ecuerdo del [C]Señor,
- ce[D]lebramos su [A]memoria
- y la e[E]ntrega de su[A] amor.
+ ce[Dm]lebramos su [Am]memoria
+ y la e[E]ntrega de su[Am] amor.
 
- 2.In[E]vitados a[A] la mesa
+ 2.In[E]vitados a[Am] la mesa
  del[G] banquete de[C]l Señor,
- recor[D]damos su mand[A]ato
+ recor[Dm]damos su mand[Am]ato
  de[E] vivir en el amor.
- [A]Comulgamo[E]s en el [A]cuerpo
+ [Am]Comulgamo[E]s en el [Am]cuerpo
  y en l[G]a sangre que[C] El nos da,
- y [D]también en e[A]l hermano
- si lo [E]amamos de ve[A]rdad.
+ y [Dm]también en e[Am]l hermano
+ si lo [E]amamos de ve[Am]rdad.
 
- 3.Es[E]te pan qu[A]e da la vida
+ 3.Es[E]te pan qu[Am]e da la vida
  y e[G]ste cáliz de[C] salud
- nos r[D]eúne a los he[A]rmanos
+ nos r[Dm]eúne a los he[Am]rmanos
  en[E] el nombre de Jesús.
- [A]Anunciamo[E]s su mem[A]oria,
+ [Am]Anunciamo[E]s su mem[Am]oria,
  celebr[G]amos su pasi[C]ón,
- el[D] misterio de[A] su muerte
- y de s[E]u resurrecci[A]ón.
+ el[Dm] misterio de[Am] su muerte
+ y de s[E]u resurrecci[Am]ón.

@@ -12,15 +12,15 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hombres-nuevos.html"
 numeroPapel: "71"
 ---
-D[A]ANOS [E7]UN CORA[A]ZON,
+D[Am]ANOS [E7]UN CORA[Am]ZON,
 G[F]RANDE [G]PARA A[C]MAR. [E]
-D[A]ANOS [E7]UN CORA[A]ZON,
-F[G]UERTE PARA LUCH[A]AR.
+D[Am]ANOS [E7]UN CORA[Am]ZON,
+F[G]UERTE PARA LUCH[Am]AR.
 
-[A]Hombres [F]nuevos, crea[G]dores de la his[C]toria
-c[A]onstruct[F]ores de [G]nueva humani[C]dad.
-H[A]ombres [F]nuevos que [G]viven la exist[C]encia
-c[A]omo rie[F]sgo de un [D]largo cam[E7]inar.
+[Am]Hombres [F]nuevos, crea[G]dores de la his[C]toria
+c[Am]onstruct[F]ores de [G]nueva humani[C]dad.
+H[Am]ombres [F]nuevos que [G]viven la exist[C]encia
+c[Am]omo rie[F]sgo de un [Dm]largo cam[E7]inar.
 
 2. Hombres nuevos luchando en esperanza
 caminantes, sedientos de verdad.

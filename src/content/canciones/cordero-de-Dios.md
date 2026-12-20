@@ -13,6 +13,6 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html
 numeroPapel: ""
 ---
 [A]Cordero de Dios que [E]quitas el pe[D]cado del [A]mundo,
-ten pi[D]edad de[E7] nos[A]otros, ten p[B]iedad de no[E]sotros.
+ten pi[D]edad de[E7] nos[A]otros, ten p[Bm]iedad de no[E]sotros.
 [A]Cordero de Dios que[E] quitas el pe[D]cado del [A]mundo,
-ten pie[D]dad de[E7] nos[A]otros[B] y d[E]anos la p[A]az.
+ten pie[D]dad de[E7] nos[A]otros[Bm] y d[E]anos la p[A]az.

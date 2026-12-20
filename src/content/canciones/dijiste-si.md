@@ -43,5 +43,5 @@ en tus labios alumbra ya [B7]el sol.
 
 Mar[E]ía, la doncella que Dios prome[C#m]tía,
 un volcán de ternura d[A]ivina,
-primave[F#]ra de un Dios Re[B7]dentor.
-(Bis: [F#] - [B7] - [E])
+primave[F#m]ra de un Dios Re[B7]dentor.
+(Bis: [F#m] - [B7] - [E])

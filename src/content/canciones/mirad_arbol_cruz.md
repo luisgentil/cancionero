@@ -12,7 +12,7 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/mirad_arbol_cruz.html"
 numeroPapel: ""
 ---
-[D]Mirad el [C]árbol de la c[D]ruz
+[Dm]Mirad el [C]árbol de la c[Dm]ruz
  donde estuvo cla[C]vada
- la salvación del [D]mundo:
- VENID VEN[C]ID ADORA[D]DLO. (2)
+ la salvación del [Dm]mundo:
+ VENID VEN[C]ID ADORA[Dm]DLO. (2)

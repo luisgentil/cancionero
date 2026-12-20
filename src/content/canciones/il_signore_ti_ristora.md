@@ -15,15 +15,15 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/il_si
 numeroPapel: ""
 ---
 (Cejilla en el cuarto traste)
- [A]Il Signore [G]ti r[C]istora.
- [D]Dio non[C] allon[G]tana.
- [C]Il Si[G7]gnore [A]viene ad[E] incont[F]rarti.
- [D]Viene ad [A]incontr[G]arti.
+ [Am]Il Signore [G]ti r[C]istora.
+ [Dm]Dio non[C] allon[G]tana.
+ [C]Il Si[G7]gnore [Am]viene ad[Em] incont[F]rarti.
+ [Dm]Viene ad [Am]incontr[G]arti.
 
 
  Versión en español:
 
- [A]El Señor es q[G]uien re[C]staura.
- [D]Dios nu[C]nca te[G] aparta. 
- [C]El Se[G7]ñor qu[A]e viene [E]a encon[F]trarte, 
- [D]viene a e[A]ncontra[G]rte.
+ [Am]El Señor es q[G]uien re[C]staura.
+ [Dm]Dios nu[C]nca te[G] aparta. 
+ [C]El Se[G7]ñor qu[Am]e viene [Em]a encon[F]trarte, 
+ [Dm]viene a e[Am]ncontra[G]rte.

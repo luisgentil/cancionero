@@ -15,17 +15,17 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus-esta-en-ti.html"
 numeroPapel: "47"
 ---
-[C]JESÚS ESTÁ [A]EN TI, ESTÁ E[F]N  MI, 
+[C]JESÚS ESTÁ [Am]EN TI, ESTÁ E[F]N  MI, 
  ESTÁ EN [G]TODOS MIS H[C]ERMANOS 
  ESTÁ EN [A]TI, ESTÁ EN[F] MÍ, 
  ESTA EN[G] TODOS MIS HERM[C]ANOS.
 
  Qu[F]ien hace crecer las [G]flores, 
- quien [C]hace descender el[A] agua, 
+ quien [C]hace descender el[Am] agua, 
  quien[F] hace nuevo tu co[G]razón 
  [F]cada ma[G]ñana.
  Qu[F]ien hace amanecer el[G] sol
- quien l[C]lena de estrellas[A] el cielo
+ quien l[C]lena de estrellas[Am] el cielo
  quien[F] en la noche más [G]oscura 
  [F]te da t[G]odo su consuelo , 
 

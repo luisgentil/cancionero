@@ -20,7 +20,7 @@ numeroPapel: "74"
 [F]Yo quiero ir y ¡[C]envíame a mí[G]!
 
    [C]Que cada uno con lo q[G]ue ha recibido
-   [Am]Se ponga al serv[E]icio de los demás
+   [Am]Se ponga al serv[Em]icio de los demás
    [F]Los dones no son para es[C]conderlos
    [F]Sino para el servic[C]io e[G]stán (Bis)
 

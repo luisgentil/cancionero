@@ -13,16 +13,16 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/padre
 numeroPapel: "29"
 ---
 En el[G] mar he oído hoy, 
-Señor[E], tu voz que me llamó
+Señor[Em], tu voz que me llamó
 y me pidi[C]ó que me entregara 
 a mis hermanos[D].
 Esa voz me [G]transformó, 
-mi vida [E]entera ya cambió
+mi vida [Em]entera ya cambió
 y sólo piens[C]o ahora Señor 
 en rep[D]etirte.
 
    PADRE NUEST[G]RO, EN TI CREEMOS,
-   PADRE NUES[E]TRO, TE OFRECEMOS,
+   PADRE NUES[Em]TRO, TE OFRECEMOS,
    PADRE NU[C]ESTRO, NUESTRAS MANOS
    DE HERMANOS (BI[D]S)
 

@@ -16,18 +16,18 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/hasta
 numeroPapel: ""
 ---
 [D]Me puede faltar todo en la[G] vida, m[A]e puede faltar [D]hasta la vida;
-per[F#]o nunca quiero que me [Bm]falte, el deseo de a[G]marte h[A]asta el fi[D]nal. 
+per[F#m]o nunca quiero que me [Bm]falte, el deseo de a[G]marte h[A]asta el fi[D]nal. 
 
     [D7]Hasta la lo[G]cura te amo Señ[A]or, ya no quedan d[D]udas en mi cora[Bm]zón,
     de que t[G]e amo, de que te [A]amo, S[D]eñor. (BIS)
 
 [D]Quiero amarte hasta el ex[G]tremo, s[A]in reservas darme por e[D]ntero,
-[F#]como los que se han ena[Bm]morado, yo te canto mi A[G]mado ha[A]sta el fin[D]al.
+[F#m]como los que se han ena[Bm]morado, yo te canto mi A[G]mado ha[A]sta el fin[D]al.
 
     Ha[D7]sta la locura ... (BIS)
 
 [D]Tú eres todo lo que [G]tengo, [A]todo lo que sueño y cuanto p[D]ienso,
-y[F#] mi corazón te lo entre[Bm]gado desde siempre mi Am[G]ado hast[A]a el fin[D]al.
+y[F#m] mi corazón te lo entre[Bm]gado desde siempre mi Am[G]ado hast[A]a el fin[D]al.
 
     [D7]Hasta la locura ... (BIS)
 

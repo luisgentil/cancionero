@@ -17,7 +17,7 @@ numeroPapel: ""
 ---
 [E]Adeste fid[B]eles
  [E]laeti tr[F#7]iumphant[B]es,
- [C#]Venite veni[B]te
+ [C#m]Venite veni[B]te
  [F#7] in Bethleh[B]em.
  [E]Natum vi[A]det[E]e
  [F#7]regem angelo[B]rum
@@ -27,9 +27,9 @@ numeroPapel: ""
  [A]VENITE ADO[B]REMUS[E] DO[B]-O-[E]MINUM.
 
  [E]En grege r[B]elicto,[E] humiles[F#7] ad cuna[B]s.
- [C#]vocati, pas[B]tor[F#7]es, apprope[B]rant.
+ [C#m]vocati, pas[B]tor[F#7]es, apprope[B]rant.
  [E]Et nos o[A]van[E]ti, g[F#7]radu festine[B]mus.
 
  [E]Aeterni Pa[B]rentis [E]splendor[F#7]em aeter[B]num.
- [C#]Velatum sub[B] ca[F#7]rne videbim[B]us:
+ [C#m]Velatum sub[B] ca[F#7]rne videbim[B]us:
  [E]Deum inf[A]ant[E]em, p[F#7]anis in volu[B]tum.

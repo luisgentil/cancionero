@@ -28,6 +28,6 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/tu_fi
 numeroPapel: "55"
 ---
 [C]Tu fidelidad es [F]grande,
-[Dm]tu fidelidad inc[C]omparable[E] es.
+[Dm]tu fidelidad inc[C]omparable[Em] es.
 [Am]Nadie como Tú, Ben[Dm]dito Dios.
 [G]Grande es [F]tu f[G]idelida[C]d.

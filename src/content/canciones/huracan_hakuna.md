@@ -13,50 +13,50 @@ numeroPapel: ""
 ---
 
 [G]Me he hecho tantas pre[D]guntas
-[E]Intentando ent[C]ender
+[Em]Intentando ent[C]ender
 [G]Me he lanzado a buscar[D]te
-[E]Sin saberte v[C]er
+[Em]Sin saberte v[C]er
 
 [G]Me asomaba al abism[D]o
-[E]Me he atrevido salt[C]ar
-Y c[G]aer [D][E]
+[Em]Me he atrevido salt[C]ar
+Y c[G]aer [D][Em]
 
     Y un hur[G]acán
-    [D]Romperá el cie[E]lo desde mi garga[C]nta
+    [D]Romperá el cie[Em]lo desde mi garga[C]nta
     [G]Gritándote
     ¿Dónde e[D]stás cuando me haces f[C]alta?
 
 [G]Y me han dado respues[D]tas
-[E]Pero no sé qué hac[C]er
+[Em]Pero no sé qué hac[C]er
 [G]He prometido seguir[D]te
-[E]Sin entende[C]r
+[Em]Sin entende[C]r
 
 [G]Y hay un eco en lo hond[D]o
-[E]Que me empuja hacia t[C]i
+[Em]Que me empuja hacia t[C]i
 [G]Y aunque sea sin sentir[D]te
-[E]Te buscar[C]é
+[Em]Te buscar[C]é
 
     [G]Y un huracán
-    [D]Romperá el cie[E]lo desde mi garga[C]nta
+    [D]Romperá el cie[Em]lo desde mi garga[C]nta
     [G]Gritándote
     ¿Dónde e[D]stás cuando me haces f[C]alta?
 
     [G]Estoy aquí, en el silen[D]cio
-    [E]Estoy aquí, en este vi[C]ento
+    [Em]Estoy aquí, en este vi[C]ento
     [G]Estoy aquí, soy este tro[D]zo de pan [C]
     [G]Estoy aquí, en tu lamen[D]to
-    [E]Estoy aquí, en este [C]eco
+    [Em]Estoy aquí, en este [C]eco
     [G]Estoy aquí, soy este tr[D]ozo de pan [C]
 
 
     [G]Y un huracán
-    [D]Romperá el cie[E]lo desde mi garga[C]nta
+    [D]Romperá el cie[Em]lo desde mi garga[C]nta
     [G]Gritándote
     ¿Dónde e[D]stás cuando me haces f[C]alta?
 
     [G]Estoy aquí
     (Y un huracán)
-    [D]Estoy aquí [E][C]
+    [D]Estoy aquí [Em][C]
     (Romperá el cielo desde mi garganta)
     Estoy aq[G]uí
     (Gritándote)
@@ -64,6 +64,6 @@ Y c[G]aer [D][E]
     (¿Dónde estás cuando me haces falta?)
 
     [G]Y tu huracán
-    [D]Romperá el cie[E]lo desde mi garga[C]nta
+    [D]Romperá el cie[Em]lo desde mi garga[C]nta
     [G]Gritándome
     [D]Cuanto me hace[C]s falta.

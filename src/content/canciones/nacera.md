@@ -22,11 +22,11 @@ la vida es sencilla [F]como tú.
 [A#]No veo inquietu[F]d n[A#]i melancol[F]ía [A#]
 que me puedan[F] ensombrec[C]er la alegrí[G]a.
 [A#]Que gran noveda[F]d d[A#]escubrir q[F]ue [A#]tú
-inventas el [F]tiempo s[C]ólo para m[A]i
-[C]NACE[G]RÁ E[A]N MI S[F]ER
-[C]EN EL S[G]ILENCIO QUE [A]VIVE EN M[F]I
-[C]BROT[G]ARÁ [A]UN CANTO Q[F]UE
-[C]NUNCA [G]NADIE CANT[A]Ó PARA T[F]I.
+inventas el [F]tiempo s[C]ólo para m[Am]i
+[C]NACE[G]RÁ E[Am]N MI S[F]ER
+[C]EN EL S[G]ILENCIO QUE [Am]VIVE EN M[F]I
+[C]BROT[G]ARÁ [Am]UN CANTO Q[F]UE
+[C]NUNCA [G]NADIE CANT[Am]Ó PARA T[F]I.
 
 Si el camino se hace duro
 como puedo tener miedo

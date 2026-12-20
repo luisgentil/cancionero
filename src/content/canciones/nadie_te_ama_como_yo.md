@@ -14,26 +14,26 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html"
 numeroPapel: ""
 ---
-C[C]uánto he esperad[E]o este momento[Am],
+C[C]uánto he esperad[Em]o este momento[Am],
   cu[F]ánto he esper[Dm]ado que estuvier[G]as así.
-  Cu[C]ánto he espera[E]do que me hablar[Am]as,
+  Cu[C]ánto he espera[Em]do que me hablar[Am]as,
   cu[F]ánto he esper[Dm]ado que vinieras[G] a mí.
 
-  [C]Yo sé bien lo qu[E]e has vivido, [Am]
+  [C]Yo sé bien lo qu[Em]e has vivido, [Am]
   [F]yo sé bien po[Dm]rqué has llorado[G].
-  [C]Yo sé bien lo [E]que has sufrido, [Am]
+  [C]Yo sé bien lo [Em]que has sufrido, [Am]
   [F]pues de tu la[Dm]do no me he ido. [G]
 
-  PUES NADIE TE A[C]MA CO[E]MO YO [Am]
+  PUES NADIE TE A[C]MA CO[Em]MO YO [Am]
   PUES NADIE TE A[F]MA CO[Dm]MO YO [G]
   MIRA LA CR[C]UZ,
-  ESA ES MI[E] MÁS GRANDE [Am]PRUEBA.
+  ESA ES MI[Em] MÁS GRANDE [Am]PRUEBA.
   NADIE TE A[F]MA C[Dm]OMO YO[G].
-  PUES NADIE TE A[C]MA CO[E]MO Y[Am]O
+  PUES NADIE TE A[C]MA CO[Em]MO Y[Am]O
   PUES NADIE TE A[F]MA CO[Dm]MO YO [G]
   MIRA LA CR[C]UZ,
-  FUE POR TI[E] FUE PORQUE TE A[Am]MO.
-  NADIE TE A[F]MA [Dm]....[G]...  [C]COM[E]O Y[Am]O....
+  FUE POR TI[Em] FUE PORQUE TE A[Am]MO.
+  NADIE TE A[F]MA [Dm]....[G]...  [C]COM[Em]O Y[Am]O....
   [F]COM[Dm]O YO[G]... COMO[C] YO.
 
   Yo sé bien lo que me dices,

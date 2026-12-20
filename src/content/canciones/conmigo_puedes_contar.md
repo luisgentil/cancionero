@@ -14,8 +14,8 @@ numeroPapel: "8"
 ---
 [A]Somos ciudadanos de un m[E]undo,
   que nece[D]sita el vuelo de una pal[E7]oma,
-  que nece[A]sita corazones abi[F#]ertos
-  y está sed[B]iento de un agua n[E]ueva.
+  que nece[A]sita corazones abi[F#m]ertos
+  y está sed[Bm]iento de un agua n[E]ueva.
   POR [A]ESO ESTAMOS AQ[E]UÍ,
   CONM[A]IGO PUEDES CON[E]TAR
   Y DEJA[D]RÉ MI EQUIPAJE A UN [E]LADO
@@ -29,5 +29,5 @@ numeroPapel: "8"
 
   [A]Somos ciudadanos de un m[E]undo
   [D]que fue creado como casa[E7] de todos,
-  [A]como el hogar de u[F#]na gran familia
-  [B]donde todos vivamo[E]s en paz.
+  [A]como el hogar de u[F#m]na gran familia
+  [Bm]donde todos vivamo[E]s en paz.

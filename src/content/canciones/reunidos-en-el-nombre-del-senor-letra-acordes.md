@@ -30,20 +30,20 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/reuni
 numeroPapel: ""
 ---
 R[G]eunidos en el[C] nombre del [G]Señor
- que nos [E]ha congre[A7]gado ante su alt[D]ar,
- celeb[A]remos el mis[D7]terio de la[G] fe [E]
- bajo el s[A]igno del a[D7]mor y la uni[G]dad, 
- celeb[A]remos el mis[D7]terio de la[G] fe [E]
- bajo el s[A]igno del a[D7]mor y la uni[G]dad.
+ que nos [Em]ha congre[A7]gado ante su alt[D]ar,
+ celeb[Am]remos el mis[D7]terio de la[G] fe [Em]
+ bajo el s[Am]igno del a[D7]mor y la uni[G]dad, 
+ celeb[Am]remos el mis[D7]terio de la[G] fe [Em]
+ bajo el s[Am]igno del a[D7]mor y la uni[G]dad.
 
  1.Tú, [G]Señor, das s[D7]entido a nuest[G]ra vida,
- tu pres[E]encia nos a[A7]yuda a camin[D]ar,
- tu Pa[G]labra es f[B7]uente de agua [E]viva
- que no[C]sotros, sed[A7]ientos, a tu [B]mesa
- ve[A]nimos[D7] a bus[G]car.
+ tu pres[Em]encia nos a[A7]yuda a camin[D]ar,
+ tu Pa[G]labra es f[B7]uente de agua [Em]viva
+ que no[C]sotros, sed[A7]ientos, a tu [Bm]mesa
+ ve[Am]nimos[D7] a bus[G]car.
 
  2.Puri[G]fica con tu [D7]gracia nuestra[G]s manos,
- ilumina[E] nuestra me[A7]nte con tu l[D]uz,
- que l[G]a fe se fo[B7]rtalezca en tu[E] Palabra
- y tu C[C]uerpo, toma[A7]do en aliment[B]o,
- no[A]s tra[D7]iga la[G] salud.
+ ilumina[Em] nuestra me[A7]nte con tu l[D]uz,
+ que l[G]a fe se fo[B7]rtalezca en tu[Em] Palabra
+ y tu C[C]uerpo, toma[A7]do en aliment[Bm]o,
+ no[Am]s tra[D7]iga la[G] salud.

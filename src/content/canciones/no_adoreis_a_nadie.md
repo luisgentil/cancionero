@@ -15,9 +15,9 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/no_ad
 numeroPapel: "46"
 ---
 No a[C]doréis a nadie, a[F] nad[G]ie más que a [C]Él.
-No a[E]doréis a nadie, a[F] nadie más que a[G] Él.
+No a[Em]doréis a nadie, a[F] nadie más que a[G] Él.
 No a[F]doréis a nadie, a[G] nadie más.
-No a[C]doréis a nadie, [E]a nadie [A]más.
+No a[C]doréis a nadie, [Em]a nadie [Am]más.
 No a[C]doréis a nadie, [F]a na[G]die más que [C]a Él.
 
 

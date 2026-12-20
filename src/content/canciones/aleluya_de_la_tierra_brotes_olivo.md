@@ -17,13 +17,13 @@ a e[B]ste mundo que se [E]muere?
 ¿[A]Quién cantará el Al[B]eluya
 de [A]esa nueva[B] luz que[E] viene?
 [E]¿Quién cuando mire la[A] Tierra
-y las tr[F#]agedias o[G#]bserve
-sentirá en su cora[C#]zón
-el [F#]dolor de quien se [B]muere?
+y las tr[F#m]agedias o[G#]bserve
+sentirá en su cora[C#m]zón
+el [F#m]dolor de quien se [B]muere?
 
 ¿Quién es capaz de salvar
 a este mundo de[E]caden[A]te
-y mant[F#]iene la espe[B]ranza
+y mant[F#m]iene la espe[B]ranza
 de los muchos que la [A]pierd[E]en?
 
 [E]EL QUE S[A]UFRE, [B7]MATA Y [E]MUERE

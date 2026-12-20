@@ -15,12 +15,12 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus-quien-eres-tu.html"
 numeroPapel: ""
 ---
-Jes[C]ús, ¿quién eres [A]Tú?, tan pobre al nac[F]er, que mueres en c[G]ruz.
-Tú [C]das Paz al lad[A]rón, inquietas al f[F]iel, prodigas pe[G]rdón.
+Jes[C]ús, ¿quién eres [Am]Tú?, tan pobre al nac[F]er, que mueres en c[G]ruz.
+Tú [C]das Paz al lad[Am]rón, inquietas al f[F]iel, prodigas pe[G]rdón.
 [F]Tú siendo cread[C]or, me quieres a [D7]mí, que soy peca[G]dor.
 [F]Tú dueño y Seño[C]r, me pides a mí,[D7] salvar la creac[G]ión.
-Jes[C]ús, ¿quién eres [A]Tú?, tan pobre al nac[F]er, que mueres en c[G]ruz.
-Tú [C]das Paz al ladró[A]n, inquietas al fiel,[F] prodigas perdón. [G]
+Jes[C]ús, ¿quién eres [Am]Tú?, tan pobre al nac[F]er, que mueres en c[G]ruz.
+Tú [C]das Paz al ladró[Am]n, inquietas al fiel,[F] prodigas perdón. [G]
 [F]Tú siendo cread[C]or, me quieres a [D7]mí, que soy peca[G]dor.
 [F]Tú dueño y Seño[C]r, me pides a mí,[D7] salvar la creac[G]ión.
 

@@ -27,7 +27,7 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html
 numeroPapel: ""
 ---
 [Dm]Vente a la montaña que allí está el Señ[D7]or, 
-[G]seguro has de verlo muy cerca de[Dm] ti,
+[Gm]seguro has de verlo muy cerca de[Dm] ti,
 en el árbol [A7]seco, en la jara en [Dm]flor. 
 ¡Vente a la mo[A7]ntaña que allí está [Dm]el Señor!
     Vente a la m[A7]ontaña, vente a la m[Dm]ontaña, 
@@ -36,7 +36,7 @@ en el árbol [A7]seco, en la jara en [Dm]flor.
     vente a la m[A7]ontaña, que allí est[Dm]á el Señor. 
 
 Vas [Dm]a ver a Cristo al sentir el c[D7]alor 
-[G]y al llegar la noche tú has de t[Dm]iritar.
+[Gm]y al llegar la noche tú has de t[Dm]iritar.
 El frío de la si[A7]erra te va a hacer p[Dm]alpar 
 el amargo fr[A7]ío que hay en tu int[Dm]erior.
 

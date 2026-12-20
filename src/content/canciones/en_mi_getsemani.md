@@ -25,7 +25,7 @@ Sólo[F] acierta si [Dm]se abraza a t[G]u proyecto
   [C]Más allá de mis [G]miedos, más allá [Am]
   [Em]de mi insegurid[F]ad qui[Dm]ero darte mi r[G]espuesta
   Aq[C]uí estoy, para[G] hacer tu vo[Am]luntad,
-  Para [E]que mi amor sea [F]decirte [G]sí
+  Para [Em]que mi amor sea [F]decirte [G]sí
   [G]Hasta el final[C].
 
 Du[C]ermen su sopor y[G] temen en el hue[Am]rto

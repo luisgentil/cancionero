@@ -15,22 +15,22 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/iglesia _peregrina_de_dios.html"
 numeroPapel: "45"
 ---
-[D]Todos un[B]idos for[E7]mando un solo [A]cuerpo
-un c[D]uerpo que en la [F#]Pascua nac[A7]ió.
-[D]Miembros de Cr[F#]isto en s[G]angre re[A7]dimidos
+[D]Todos un[Bm]idos for[E7]mando un solo [A]cuerpo
+un c[D]uerpo que en la [F#m]Pascua nac[A7]ió.
+[D]Miembros de Cr[F#m]isto en s[G]angre re[A7]dimidos
 [D]Iglesia pereg[A7]rina de D[D]ios.
-[D]Vive en [B]nosotros[E7] la fuerza del[A] Espíritu,
-[D]que el hijo desd[F#]e el Padre[A7] envió.
-[D]Él nos empuja [F#]nos guía [G]y alimen[A7]ta,
+[D]Vive en [Bm]nosotros[E7] la fuerza del[A] Espíritu,
+[D]que el hijo desd[F#m]e el Padre[A7] envió.
+[D]Él nos empuja [F#m]nos guía [G]y alimen[A7]ta,
 [D]Iglesia pereg[A7]rina de D[D]ios.
 
 [A7]SOMOS EN LA TIERRA S[D]EMILLA DE OTRO REINO,
 [G]SOMOS TESTIMONIO DE [A7]AMOR. [D7]
-[E]PAZ PARA LAS[G] GUERRAS
-[D]Y L[F#]UZ ENTRE LAS SOMBRAS
+[Em]PAZ PARA LAS[G] GUERRAS
+[D]Y L[F#m]UZ ENTRE LAS SOMBRAS
 [D]IGLESIA PE[A7]REGRINA DE [D]DIOS,
-[E]PAZ PARA LAS[G] GUERRAS
-[D]Y LUZ ENTRE L[F#]AS SOMBRAS
+[Em]PAZ PARA LAS[G] GUERRAS
+[D]Y LUZ ENTRE L[F#m]AS SOMBRAS
 [D]IGLESIA PE[A7]REGRINA DE [D]DIOS.
 
 Rugen tormentas y a veces nuestra barca,

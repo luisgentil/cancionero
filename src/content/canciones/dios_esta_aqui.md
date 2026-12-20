@@ -11,9 +11,9 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/dios_esta_aqui.html"
 numeroPapel: "5"
 ---
-[C]Dios e[G]stá aq[A]uí,
+[C]Dios e[G]stá aq[Am]uí,
 tan [F]cierto como el aire [G]que res[C]piro[C7],
-tan [F]cierto como la m[G]añana se l[C]eva[Em]nta, [A]
+tan [F]cierto como la m[G]añana se l[C]eva[Em]nta, [Am]
 tan [F]cierto como que este[G] canto
 lo puede[C]s oír.
 

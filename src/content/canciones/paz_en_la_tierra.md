@@ -11,26 +11,26 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/paz_en_la_tierra.html"
 numeroPapel: "30"
 ---
-[C]PAZ E[G]N LA T[A]IERRA, [G]
-[C]PAZ EN [G]LAS ALT[A]URAS, [G]
+[C]PAZ E[G]N LA T[Am]IERRA, [G]
+[C]PAZ EN [G]LAS ALT[Am]URAS, [G]
 [F]EL GOZO ET[G]ERNO REI[C]NE, [C7]
-[F]EN NU[D]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C]
+[F]EN NU[Dm]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C]
 
 [C]Da la [G]paz, hermano, [F]da la [C]paz,
 [F]constrúye[G]la en tu coraz[C]ón
 y con tu[C7] gesto afir[F]marás 
-que[D] quieres la[G] paz[G7].
+que[Dm] quieres la[G] paz[G7].
 Que tu [C]paz, he[G]rmano, se[F]a don[C],
 [F]es el mejo[G]r signo de am[C]or
 que tu nos[C7] puedes of[F]recer,
-ab[D]razo de [G]paz. [G7]
+ab[Dm]razo de [G]paz. [G7]
 Voz 1 (Voz 2)
-[C]PAZ E[G]N LA T[A]IERR[G]A,
+[C]PAZ E[G]N LA T[Am]IERR[G]A,
 (Paz, paz, paz, Señor,)
-[C]PAZ EN [G]LAS ALT[A]URAS, [G]
+[C]PAZ EN [G]LAS ALT[Am]URAS, [G]
 (paz, paz, paz, Señor,)
 [F]EL GOZO ET[G]ERNO REI[C]NE, [C7]
 ( el mundo vive...(...sediento de paz,)
-[F]EN NU[D]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C]
+[F]EN NU[Dm]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C]
 (sediento de tu amor)
 (sólo 1ª vez<: dame de esa...)

@@ -15,21 +15,21 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/.html
 numeroPapel: "35"
 ---
 [D]Somos como un tor[A]rente
-[B]que recién se está fo[F#]rmando 
+[Bm]que recién se está fo[F#m]rmando 
 [G]y que mañana a más tar[D]dar 
 [E]arrasará con t[A]odo.
 [D]Nos estamos prepar[A]ando 
-[B]para redimir al mund[F#]o 
+[Bm]para redimir al mund[F#m]o 
 [G]y a ese hombre tan escl[D]avo de sí
 [A]que forma la socied[D]ad. [A]
 
 [D]SOMOS IGLESI[A]A JOVEN 
-TRATAMOS DE TRANS[B]FORMAR 
-EL [F#]MUNDO ENTERO 
+TRATAMOS DE TRANS[Bm]FORMAR 
+EL [F#m]MUNDO ENTERO 
 EN UNA[G] SOCIEDAD LIMP[D]IA Y  JUSTA 
 [E]DONDE  NO EXISTA LA ESCL[A]AVITUD 
 [D]NO NOS DETENDRÁ NAD[A]A NI NADIE 
-[B]SEREMOS LOS QUE ROMPA[F#]N LAS CADENAS, 
+[Bm]SEREMOS LOS QUE ROMPA[F#m]N LAS CADENAS, 
 L[G]AS CADENAS QUE A[D]TAN 
 [A]A ESTE MUNDO SIN [D]AMO[G]R. [A][D]
 

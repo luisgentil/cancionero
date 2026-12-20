@@ -17,15 +17,15 @@ urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/jesus
 numeroPapel: "7"
 ---
 [C]Jesús es, [F]Jesús es S[C]eño[G7]r,
- [F]Jesús es,[G] Jesús es [C]Señ[A]or, 
+ [F]Jesús es,[G] Jesús es [C]Señ[Am]or, 
  [F]Jesús es,[G] Jesús es S[C]eñor[G7].
 
  [C]Aleluya,[F] aleluy[C]a, [G7]
- [F]aleluya[G], alel[C]uya[A],
+ [F]aleluya[G], alel[C]uya[Am],
  [F]aleluy[G]a, alelu[C]ya. [G7]
 
  [C]Gloria a Dios,[F] gloria, gloria a [C]Dio[G7]s,
- [F]gloria a Dios, [G]gloria, gloria [C]a D[A]ios,
+ [F]gloria a Dios, [G]gloria, gloria [C]a D[Am]ios,
  [F]gloria a Dios,[G] gloria, gloria[C] a D[G7]ios.
 
  Jesús es, Jesús es Señor...

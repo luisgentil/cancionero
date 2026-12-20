@@ -29,24 +29,24 @@ numeroPapel: "23"
 [C]Esto que t[G]e doy es v[F]ino y pan S[G]eñor,
 [F]esto que [C]te doy es mi tr[G]abajo;
 [F]es mi corazón,[G] mi alma,
-[C]es mi tiempo[A] mi razón,
+[C]es mi tiempo[Am] mi razón,
 [F]el esfu[G]erzo de mi cami[C]nar.
 
 [C]Esto que t[G]e doy, mi [F]vida es Señ[G]or.
 [F]Es mi amo[C]r también es mi[G] dolor.
 [F]Es la ilusión;[G] mis sueños.
-[C]Es mi gozo y[A] mi llorar
+[C]Es mi gozo y[Am] mi llorar
 [F]Es mi c[G]anto y mi oraci[C]ón.
 
    [C]Toma mi [G]vida, [F]ponla en tu cora[G]zón.
    [C]Dame tu [G]mano y [F]lléva[G]me.
    [F]Cambia mi pan [G]en tu carne
-   [C]y mi vino en[A] tu sangre,
+   [C]y mi vino en[Am] tu sangre,
    y a[F] mí, Señor,[G] renuév[C7]ame,
    [F]límpiame[G] y sálv[C]ame.
 
 [C]Y esto que[G] te doy, n[F]o solo yo S[G]eñor.
 [F]Esta voz tambié[C]n es de mi he[G]rmano.
 [F]Es la unión, la paz, el [G]orden,
-[C]la armonía y feli[A]cidad, 
+[C]la armonía y feli[Am]cidad, 
 [F]es un c[G]anto en comunid[C]ad.

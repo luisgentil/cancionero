@@ -19,10 +19,10 @@ numeroPapel: "53"
 ---
 [C]Nada nos sep[F]ara[C]rá, [F][G]
  [C]nada nos sep[F]ara[C]rá, [F][G]
- [C]nada nos se[G]para[A]rá, [E][F]
+ [C]nada nos se[G]para[Am]rá, [Em][F]
  del A[G]mor de D[C]ios.
 
  [C]Nada nos sep[F]ara[C]rá, [F][G]
  [C]nada nos sep[F]ara[C]rá, [F][G]
- [C]nada nos se[G]para[A]rá, [E][F]
+ [C]nada nos se[G]para[Am]rá, [Em][F]
  del [G]Amor de [C]Dios.

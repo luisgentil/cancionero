@@ -15,12 +15,12 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/mi_dios_esta_vivo.html"
 numeroPapel: "11"
 ---
-[G]Mi Dios está vivo, Él[E] no está muerto.
-Mi[A] Dios est[D7]á vivo e[G]n mi corazón.
-[G]Mi Dios está vivo, ha re[E]sucitado,
+[G]Mi Dios está vivo, Él[Em] no está muerto.
+Mi[Am] Dios est[D7]á vivo e[G]n mi corazón.
+[G]Mi Dios está vivo, ha re[Em]sucitado,
 lo [C]siento en mis[D7] manos,
-lo [G]siento en mis p[E]ies,
-lo s[A]iento en mi[D7] alma y en mi[G] ser.
+lo [G]siento en mis p[Em]ies,
+lo s[Am]iento en mi[D7] alma y en mi[G] ser.
 
 OH, OH, OH,[D7] OH,
 HAY QUE NACER DE[G]L AGUA.
