@@ -21,8 +21,8 @@ numeroPapel: "56"
  [F]hazme transpare[C]nte
  l[G]léname[C] de[G] paz
 
- [C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e
- [C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e [C]
+ {start_of_chorus}[C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e
+ [C]Mad[G]re, [Am]Madr[Em]e, M[F]adr[C]e, [Dm]Madr[G]e [C] {end_of_chorus}
 
  [C]Gracias Madre [G]mía
  Por lle[Am]varnos a[Em] Jesús

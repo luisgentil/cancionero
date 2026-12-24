@@ -18,15 +18,13 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/ven-a-la-fiesta.html"
 numeroPapel: "1"
 ---
-[D]VEN [A]A LA [Bm]FIESTA, 
- (ven tú, podrás)
- ES EL M[G]OMENTO DE R[Em]EZAR Y DE C[A]ANTAR.
- (cantar)      (vamos a la fiesta)
- [D]HOY [A]CELE[Bm]BRAMOS
- (Jesús está)
+{start_of_chorus}
+[D]VEN [A]A LA [Bm]FIESTA, (ven tú, podrás)
+ ES EL M[G]OMENTO DE R[Em]EZAR Y DE C[A]ANTAR. (cantar)      (vamos a la fiesta)
+ [D]HOY [A]CELE[Bm]BRAMOS (Jesús está)
  QUE EN NUEST[G]RAS VIDAS 
  DIOS VIVI[A]ENDO SIEMP[D]RE ESTÁ.
-
+{end_of_chorus}
 
  1. [G]Ven a la fi[A]esta a part[D]icipa[Bm]r; 
  (uh,uh,ah,gua,gua)

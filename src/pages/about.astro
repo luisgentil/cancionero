@@ -1,19 +1,25 @@
 ---
-import Base from '../layouts/Base.astro';
+import Base from "../layouts/Base.astro";
 
 const pageTitle = "Sobre esta web";
-
 ---
+
 <Base titulo="sobre esta web">
+  <h1>{pageTitle}</h1>
+  <p>He aquí algunos datos sobre esta web:</p>
+  <p>- Esta es una web construida con Astro.</p>
+  <p>- Contiene contenido sobre el cancionero y la liturgia.</p>
+  <p>- Y noticias, sugerencias, reflexiones.... ya iremos viendo.</p>
+  <p>
+    El contenido de esta web es de carácter divulgativo y educativo, y se
+    publica con la intención de difundir el conocimiento sobre los cantos y la
+    liturgia.
+  </p>
+  <p>Se emplean cookies para mejorar la experiencia del usuario.</p>
 
-    <h1>{pageTitle}</h1>
-    <p>He aquí algunos datos sobre esta web:</p>
-    <ul>
-      <li>Esta es una web construida con Astro.</li>
-      <li>Contiene contenido sobre el cancionero y la liturgia.</li>
-      <li>Y noticias, sugerencias, reflexiones.... ya iremos viendo.</li>
-    </ul>
-
-    <p>En todo caso se reconoce la autoría de cada autor, y se publican aquí con la intención de difundir los cantos para facilitar su conocimiento y su interpretación, respetando sus derechos correspondientes. </p>
-
+  <p>
+    En todo caso se reconoce la autoría de cada autor, y se publican aquí con la
+    intención de difundir los cantos para facilitar su conocimiento y su
+    interpretación, respetando sus derechos correspondientes.
+  </p>
 </Base>

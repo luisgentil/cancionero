@@ -26,8 +26,8 @@ La sem[Am]illa que ha caído
 ya g[Dm]ermina y está en flor.
 Con el c[F]orazón en fiesta canta[E]ré:
 
-[C]AVE  MA[Dm]RÍA,  [F]AVE MAR[C]ÍA. [G]
-[C]AVE  MA[Dm]RÍA,  [F]AVE MA[C]RÍA[G]. [C]
+ {start_of_chorus}[C]AVE  MA[Dm]RÍA,  [F]AVE MAR[C]ÍA. [G]
+[C]AVE  MA[Dm]RÍA,  [F]AVE MA[C]RÍA[G]. [C] {end_of_chorus}
 
 2.- Desde que yo era un niño
 has estado junto a mí,

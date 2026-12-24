@@ -18,13 +18,13 @@ numeroPapel: "72"
   [A#]si trabajamos en hacer el bi[C]en.
   [F]Felices somos en la humil[C]dad, 
   [Dm]si como niños sabemo[Am]s vivir.
-  [A#]Será nues[C]tra heredad [F]la t[C]ierr[Dm]a, la[A#] tier[C]ra.
+  [A#]Será nues[C]tra heredad [F]la t[C]ierr[Dm]a, la[A#] tie  r[C]ra.
 
-      Si e[F]l grano de [C]trigo
+  {start_of_chorus}   Si e[F]l grano de [C]trigo
       no m[Am]uere en la t[Dm]ierra
       es i[A#]mposible que[C] nazc[F]a fr[C]uto.
       [F]aquel que [C] da s[Am]u vida para [Dm]los demás
-      tend[A#]rá siempre[C] al Seño[F]r.
+      tend[A#]rá siempre[C] al Seño[F]r. {end_of_chorus}
 
   [Dm]Felices somos si compar[C]timos, 
   [A#] si nuestro tiempo es para los de[A]más.

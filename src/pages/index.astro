@@ -32,17 +32,6 @@ const ultimaCancion = canciones
     <li><a href={ruta("/buscar/")}>Buscador</a> por título o autor.</li>
   </ul>
 
-  {ultimaCancion && (
-        <article class="ultimo-post">
-          <img src={ruta("/images/ultima-cancion.jpg")} alt={"última canción"} loading="lazy" />
-                <div class="contenido">
-    <p class="etiqueta">Última canción añadida </p>
-    <h2>  <a href={ruta(`/canciones/${ultimaCancion.id}/`)}>{ultimaCancion.data.titulo}</a></h2>
-    <p>{ultimaCancion.data.autor}</p>
-  </div>
-    </article>
-  )}
-
   {ultimoPost && (
     <article class="ultimo-post">
       {post.image?.url && (
@@ -55,4 +44,16 @@ const ultimaCancion = canciones
       </div>
     </article>
   )}
+  
+    {ultimaCancion && (
+          <article class="ultimo-post">
+            <img src={ruta("/images/ultima-cancion.jpg")} alt={"última canción"} loading="lazy" />
+                  <div class="contenido">
+      <p class="etiqueta">Última canción añadida </p>
+      <h2>  <a href={ruta(`/canciones/${ultimaCancion.id}/`)}>{ultimaCancion.data.titulo}</a></h2>
+      <p>{ultimaCancion.data.autor}</p>
+    </div>
+      </article>
+    )}
+    
 </Base>

@@ -14,4 +14,5 @@ Antes de terminar 2026 se añaden algunas novedades:
 - El autor también se acerca al título.
 - Se ha corregido el error de los tonos menores, que faltaban en algunos cantos.
 - Se añade un estilo más destacado cuando el canto está incluido en el cancionero de papel.
+- Los estribillos quedan destacados con un estilo propio: comenzando con algunas canciones, se irá actualizando.
 Espero que te resulte fácil adaptarte al cambio.

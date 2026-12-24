@@ -11,10 +11,10 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/paz_en_la_tierra.html"
 numeroPapel: "30"
 ---
-[C]PAZ E[G]N LA T[Am]IERRA, [G]
+{start_of_chorus}[C]PAZ E[G]N LA T[Am]IERRA, [G]
 [C]PAZ EN [G]LAS ALT[Am]URAS, [G]
 [F]EL GOZO ET[G]ERNO REI[C]NE, [C7]
-[F]EN NU[Dm]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C]
+[F]EN NU[Dm]ESTRO CO[G]RAZÓ[G7]N.       ([G]BIS) [C] {end_of_chorus}
 
 [C]Da la [G]paz, hermano, [F]da la [C]paz,
 [F]constrúye[G]la en tu coraz[C]ón

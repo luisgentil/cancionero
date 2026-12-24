@@ -8,6 +8,7 @@ export async function GET() {
     titulo: c.data.titulo ?? c.id,
     autor: c.data.autor ?? '',
     tono: c.data.tono ?? '',
+    numero: c.data.numeroPapel ?? '',
     // mismo arreglo que en la página de cada canción (espacios tras los acordes)
     letra: c.body.trim().replace(/(?<=\S)\[([^\]]+)\]( +)(?=\S)/g, '$2[$1]'),
   }));

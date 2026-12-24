@@ -13,7 +13,7 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/nada_te_turbe.html"
 numeroPapel: ""
 ---
-[Am]Nada te [D7]turbe, [G]nada te es[C]pante; 
+[Am]Nada te [Dm7]turbe, [G]nada te es[C]pante; 
  [F]quien a Dios [Dm]tiene [E]nada le [Am]falta.
- [Am]Nada te [D7]turbe, [G]nada te es[C]pante, 
+ [Am]Nada te [Dm7]turbe, [G]nada te es[C]pante, 
  [F]sólo D[Dm]ios b[E]ast[Am]a.

@@ -97,16 +97,27 @@ import Base from '../../layouts/Base.astro';
         const art = document.createElement('article');
         art.className = 'diapositiva';
         art.innerHTML = `
-          <h2><a href="${BASE}/canciones/${encodeURIComponent(cancion.id)}/"></a></h2>
-          <p class="autor"></p>
-          <div class="controles">
-            <button type="button" class="bajar">-1 semitono</button>
-            <span class="tono"></span>
-            <button type="button" class="subir">+1 semitono</button>
+          <div class="cabecera-cancion">
+            <div class="cabecera-titulo">
+              <h2><a href="${BASE}/canciones/${encodeURIComponent(cancion.id)}/"></a></h2>
+              <p class="autor"></p>
+            </div>
+            <div class="controles">
+              <button type="button" class="bajar" title="Bajar medio tono">-&#189; &#9834;</button>
+              <span class="tono"></span>
+              <button type="button" class="subir" title="Subir medio tono">+&#189; &#9834;</button>
+            </div>
           </div>
           <div class="cancion-render"></div>`;
         art.querySelector('h2 a').textContent = cancion.titulo;
         art.querySelector('.autor').textContent = cancion.autor;
+        if (cancion.numero) { // nº del cancionero de papel: círculo al principio de la fila de botones
+          const num = document.createElement('span');
+          num.className = 'num-cancionero';
+          num.title = 'Número en el cancionero de papel';
+          num.textContent = cancion.numero;
+          art.querySelector('.controles').prepend(num);
+        }
         const d = { cancion, semitonos: 0, render: art.querySelector('.cancion-render'), tonoEl: art.querySelector('.tono') };
         art.querySelector('.bajar').addEventListener('click', () => { d.semitonos--; pintar(d); });
         art.querySelector('.subir').addEventListener('click', () => { d.semitonos++; pintar(d); });
@@ -162,9 +173,10 @@ import Base from '../../layouts/Base.astro';
     overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
   }
   .diapositiva { flex: 0 0 100%; min-width: 0; box-sizing: border-box; scroll-snap-align: start; padding: 0 0.25rem; }
-  .diapositiva h2 { margin: 0.2rem 0; font-size: 1.6rem; }
-  .diapositiva .autor { margin: 0; color: var(--gris-texto); }
+  .diapositiva .cabecera-titulo h2 { margin: 0.2rem 0 0; font-size: 1.6rem; line-height: 1.15; }
+  .diapositiva .autor { margin: 0.15rem 0 0; color: var(--gris-texto); }
   .diapositiva .tono { font-weight: bold; font-size: 1.2rem; min-width: 3ch; text-align: center; }
+  .diapositiva .tono:empty { display: none; }
 
   .cancion-render { overflow-x: auto; font-size: 1.1rem; }
   @media screen and (max-width: 480px) { .cancion-render { font-size: 0.95rem; } }

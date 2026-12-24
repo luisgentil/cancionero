@@ -11,13 +11,14 @@ palabrasClave:
 urlAnterior: "https://pilgrim.neocities.org/cancionero/resources/canciones/gloria-gloria-aleluya.html"
 numeroPapel: "14"
 ---
+{start_of_chorus} 
 [E]GLORIA, GLORIA, ALELUYA,
  [A]GLORIA, GLORIA, ALEL[E]UYA,
  [E]GLORIA, GLORIA, ALELUYA 
  EN [A]NOMBRE [B7]DEL SEÑ[E]OR.
+{end_of_chorus}
 
  Cuan[E]do sientas que tu hermano
-
  necesita de tu amor,
  no l[A]e cierres las entrañas
  ni e[E]l calor del corazón.
@@ -29,17 +30,11 @@ numeroPapel: "14"
 
 
  Cristo dijo que quien llore
-
  su consuelo encontrará,
-
  quien es pobre, quien es limpio,
-
  será libre y tendrá paz.
-
  Rompe pronto tus cadenas,
-
  eres libre de verdad,
-
  empieza a caminar.
 
  ESTRIBILLO.
